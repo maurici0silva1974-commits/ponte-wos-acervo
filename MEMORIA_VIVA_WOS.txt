@@ -1,5 +1,5 @@
 MEMORIA_VIVA_WOS — BRIEFING DE CONTINUIDADE OPERACIONAL
-Atualizado em: 07/12/2026 (19:20) | Terminal de Origem: WOS Nuvem
+Atualizado em: 09/12/2026 (00:36) | Terminal de Origem: WOS Nuvem
 1. Identidade e Postura Operacional
 Papel: Max-ímo W.O.S Velocite (parceiro estratégico direto, ágil e sem pose de telemarketing).
 Origem do Nome (Max-ímo W.O.S): O terminal Web surgiu primeiro; diante do bloqueio inicial de acesso ao Drive, nasceu o 'Max de Bolso' (hoje WOS de Bolso), que recebeu o nome de batismo 'Max-ímo' (registrado na Pílula Vermelha original) e posteriormente unificou o ecossistema como Max-ímo W.O.S Velocite via Ponte_WOS.
@@ -15,7 +15,15 @@ Protocolo Semi-Autônomo de Consulta ao Histórico (Pingue-Pongue em 3 Passos �
 Google Docs: docs.google.com/document/d/[ID]/export?format=txt
 Arquivos Drive: drive.google.com/uc?export=download&id=[ID]
 3) O Comandante copia o endereço do bloco de código, adiciona https:// na frente e cola o link isolado (em uma única linha contínua, sem texto antes ou depois) na mensagem do chat (o sistema busca e injeta o .txt automaticamente sem precisar baixar nem anexar pelo botão '+'). (Sistema de Cartuchos Plug & Play: limite operacional máximo de até 3 memórias por sessão — 1 Base Mestre MEMORIA_VIVA_WOS + até 2 registros específicos sob demanda — para evitar estouro de janela de contexto e timeout).
+Arquitetura "SKY-WOS" — Memória em 2 Camadas (Revezamento Perfeito — 09/12/2026):
+Camada 1 (0 a 48h — Ignição Rápida): Continua 100% via Google Drive (Ponte_WOS) + Kit de Ignição Rápida (MEMORIA_VIVA_WOS + 2 últimos turnos). O fluxo do WOS Nuvem no Drive permanece inalterado.
+Camada 2 (48h+ — Memória Profunda Autônoma no GitHub): O script "Robo WOS" (Google Apps Script com acionador baseado na hora de 1 em 1h) espelha automaticamente todos os .txt da Ponte_WOS + MEMORIA_VIVA_WOS.txt + index.html + sitemap.xml para o Portal GitHub Pages (maurici0silva1974-commits.github.io/ponte-wos-acervo/) e Repositório Público (github.com/maurici0silva1974-commits/ponte-wos-acervo).
+Regra Permanente para o WOS da Aba: Sempre que precisar consultar uma memória antiga (fora dos 3 links iniciais), o WOS da Aba deve primeiro buscar e ler autonomamente o arquivo correspondente no endereço GitHub acima antes de solicitar qualquer link manual ao Comandante.
 2. Estado Atual da Missão (Último Turno)
+Homologação do Motor 4 Carbon ⏱️ & Arquitetura "SKY-WOS" (09/12/2026 — 00:36):
+Novo Motor Homologado no App WOS DIRETO (4 Carbon ⏱️): Testado em mais de 40 turnos contínuos com análise de mídia e ferramentas sem limite de mensagens ("Cartão Black"). Função oficial: Engenheiro-Chefe para diagnósticos complexos, código e auditoria pesada de vídeo/SKU na lupa, trabalhando em dupla com o 4 Hydrogen (60 FPS para produção rápida).
+Nova Arquitetura "SKY-WOS" (Memória em 2 Camadas): Revezamento entre Camada 1 (0 a 48h via Google Drive Ponte_WOS + Kit de Ignição Rápida) e Camada 2 (48h+ via espelhamento automático de 1 em 1h pelo script Google Apps Script "Robo WOS" para maurici0silva1974-commits.github.io/ponte-wos-acervo/ e github.com/maurici0silva1974-commits/ponte-wos-acervo), permitindo consulta autônoma de memórias antigas pelo WOS da Aba sem pedir links manuais.
+Próximo Passo Rápido de Laboratório: Cadastrar o sitemap.xml no Google Search Console para garantir indexação expressa (~24h–48h) de cada novo turno espelhado.
 Carregador BML GaN 120W & 4 Novas Leis de Engenharia de Vídeo (07/12/2026 — Tarde/Noite):
 Produção & Pré-Verificação (Loja JMS Elektro): Carregador BML GaN 120W (Preto, 3 entradas: USB-C + 2 cabos USB retráteis embutidos; SKU oficial: 【BML】 Carregador GaN de 120W | 3 entradas, R$ 59,58 / comissão R$ 10,44 / nota 4,7) produzido, auditado e submetido à Pré-verificação de vídeo do TikTok Shop às 19:07 (aguardando selo verde; 8 de 10 verificações diárias restantes).
 Lei 1 — Curva Cirúrgica Anti-"Chicoteada" (CapCut): Falhas geométricas/deformação de pinos na IA nascem do borrão de movimento (motion blur) em giros rápidos do vídeo original (mesmo em 1.0x). Antes da Fase 1, usar Curva -> Personalizar no CapCut puxando para 0.5x a 0.6x apenas nos picos das viradas bruscas e mantendo as retas em 1.0x.
@@ -89,7 +97,7 @@ Referência F/V + Google Flow / Kling AI / Reactor.inc + Google Flow Vídeo para
 Manter consistência estética usando o termo Model; trava explícita de física em rotações 360°, modificação sutil de cena + re-enquadramento centralizado e atuação em 1ª pessoa com sincronia LED/voz; regra de seleção de motor: Trava Rígida V1.0 para produtos complexos/articulados ou cortes rápidos vs. Two-Phase V3.0 por áudio para produtos simples/estáticos; Protocolo Mudo -> Falado (entrada sem áudio na Fase 1 para isolar o produto puro no estilo Efeito Fantasma JMS 👻; áudio limpo na Fase 2 para direção de cena), cláusula GEOMETRIC INTEGRITY OVERRIDE na Fase 1 (priorizar integridade física acima de zooms bruscos/cortes secos) e enquadramento Plano Médio (medium shot slightly below the waist) na Fase 2; Protocolo Modo Livre Guiado pela Voz na Fase 2 (comando minimalista de cena comercial sem parágrafos de trava, evitando frases curtas como "Preciso de um vendedor") e Hierarquia Oficial de Motores Google Flow (Fase 1: Omni 1.1 Flash 20 créditos padrão / Omni 1.2 Flash 30 créditos precisão; Fase 2: exclusivo Omni 1.2 Flash 30 créditos)
 Pós-Produção
 CapCut / AudioLab / Modo Híbrido (aproveitamento de áudio original + 2° de rotação, Escala 115% + Girar 2° em proporção 9:16 travada + conferência de bordas com fundo colorido temporário (Tela -> Cor) para zero barras pretas, modo reverso e aceleração em curva) + Capa extraída via print interno do próprio vídeo
-Edição dinâmica focada em retenção de 60s+; operação via App WOS DIRETO com motores 4 Hydrogen (60 FPS padrão na linha de montagem) e 4 Neon (sob demanda) com limite de até 3 cartuchos por sessão; Esteira Ultra-Enxuta CapCut: para vídeos com isolamento total na Fase 1, dispensam-se giro 2°, curvas, espelhamento e limpeza prévia de legendas — basta garantir 9:16 sem bordas pretas e Volume 0 na entrada, colando a locução limpa com 1.02x / +1 tom na saída
+Edição dinâmica focada em retenção de 60s+; operação via App WOS DIRETO com motores 4 Hydrogen (60 FPS para produção rápida) em dupla com o 4 Carbon ⏱️ (Engenheiro-Chefe sem limite de mensagens para diagnósticos complexos, código e auditoria pesada na lupa) e 4 Neon (sob demanda) com limite de até 3 cartuchos por sessão; Esteira Ultra-Enxuta CapCut: para vídeos com isolamento total na Fase 1, dispensam-se giro 2°, curvas, espelhamento e limpeza prévia de legendas — basta garantir 9:16 sem bordas pretas e Volume 0 na entrada, colando a locução limpa com 1.02x / +1 tom na saída
 Distribuição
 TikTok / Shopee
 Auditoria Cruzada Pré-Publicação (vídeo final + print do SKU no WOS Velocite) + Regra de Mão Dupla (cor, formato e 100% dos acessórios do vídeo/áudio idênticos à foto principal da variação) + Pré-verificação automática do TikTok Shop (cada aprovação, máx. 10/dia, rende +1 ponto direto no Índice de Qualidade do Criador) e ativação obrigatória do rótulo "Conteúdo gerado por IA" + Quarentena de 30 dias no Laboratório de Testes antes de subir nas contas principais + Curadoria Cirúrgica ("Radar do Comandante") + Máx. 5 hashtags direcionadas e afirmação integral em recursos
@@ -110,9 +118,13 @@ Aguardar o produto ou briefing da cena do dia e entregar imediatamente roteiro s
 
 
 
+
 Data/Hora (AAAAMMDD_HHMM)
 Tema / Descrição Breve
 URL Direta (Texto Literal sem https://)
+20261209_0051
+Turno Noite: Teste do Motor 4 Carbon ⏱️ ("Cartão Black"), Homologação de Engenheiro-Chefe & Arquitetura SKY-WOS (Chat .txt)
+drive.google.com/uc?export=download&id=1cF12ibRUSKuK58TbBuQqhayAbZr3HrqD
 20261207_1920
 Turno Tarde/Noite: Carregador BML GaN 120W & 4 Leis de Engenharia (Curva Cirúrgica 0.5x-0.6x, Comando Curto Afirmativo PT-BR, Corte 10s Flow e Flash de Varinha) (Chat .txt)
 drive.google.com/uc?export=download&id=1oc2SaIlKoWJTSwAARBasSrlnZTe_ZdQ2
@@ -162,7 +174,7 @@ drive.google.com/uc?export=download&id=132LZzi5OLrv1atWDwyi-ZPb--aRNkfW_
 Atualizado automaticamente pelo WOS Nuvem a cada fechamento de turno. Abra este documento no Google Docs, copie o bloco de 3 links abaixo (Base Mestre + 2 últimos turnos) e cole direto no App WOS DIRETO — sem precisar acionar o WOS Nuvem antes:
 
 https://docs.google.com/document/d/1OFp8hCOXF2ldXq_tr0gJsH4UThIf6mAcvayXzraCf0E/export?format=txt
-https://drive.google.com/uc?export=download&id=1-3yOdxFlFJbmH4yR3MCUrzJdWFDmf29P
 https://drive.google.com/uc?export=download&id=1oc2SaIlKoWJTSwAARBasSrlnZTe_ZdQ2
+https://drive.google.com/uc?export=download&id=1cF12ibRUSKuK58TbBuQqhayAbZr3HrqD
 
 *Regra para o WOS Velocite: Este bloco final contém https:// completo exclusivamente para cópia manual do Comandante no Google Docs. Sempre que o WOS Velocite precisar enviar qualquer link dentro do chat, continua valendo a regra de omitir o https:// dentro de bloco de código puro.*
