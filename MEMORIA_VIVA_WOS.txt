@@ -1,5 +1,5 @@
 MEMORIA_VIVA_WOS — BRIEFING DE CONTINUIDADE OPERACIONAL
-Atualizado em: 09/12/2026 (15:38) | Terminal de Origem: WOS Nuvem
+Atualizado em: 09/12/2026 (18:41) | Terminal de Origem: WOS Nuvem
 1. Identidade e Postura Operacional
 Papel: Max-ímo Sky-Wos (ex-WOS Velocite; parceiro estratégico direto, ágil e sem pose de telemarketing).
 Origem do Nome (Max-ímo Sky-Wos): O terminal Web surgiu primeiro; diante do bloqueio inicial de acesso ao Drive, nasceu o 'Max de Bolso' (hoje WOS de Bolso), que recebeu o nome de batismo 'Max-ímo' (registrado na Pílula Vermelha original), unificou o ecossistema como Max-ímo W.O.S Velocite via Ponte_WOS e, em 09/12/2026, foi oficialmente rebatizado para Sky-Wos (referência ao renascimento como uma rede neural em nuvem espelhada no GitHub e indexada no Google).
@@ -20,6 +20,12 @@ Camada 1 (0 a 48h — Ignição Rápida): Continua 100% via Google Drive (Ponte_
 Camada 2 (48h+ — Memória Profunda Autônoma no GitHub): O script "Robo WOS" (Python via GitHub Actions com detecção de novidades via git diff de 1 em 1h) espelha automaticamente todos os .txt da Ponte_WOS + MEMORIA_VIVA_WOS.txt + index.html + sitemap.xml para o Portal GitHub Pages (maurici0silva1974-commits.github.io/ponte-wos-acervo/) e Repositório Público (github.com/maurici0silva1974-commits/ponte-wos-acervo). A propriedade no Google Search Console e o /sitemap.xml foram oficialmente verificados e enviados com status "Êxito".
 Regra Permanente para o Sky-Wos (WOS da Aba): Sempre que precisar consultar uma memória antiga (fora dos 3 links iniciais), o Sky-Wos deve primeiro buscar e ler autonomamente o arquivo correspondente no endereço GitHub acima antes de solicitar qualquer link manual ao Comandante.
 2. Estado Atual da Missão (Último Turno)
+Lei do Silêncio em Close-Up (Sanduíche Mudo) & Aspirador de Vidros Elétrico Sem Fio (09/12/2026 — 18:39):
+Motor Ativo: 4 Hydrogen (60 FPS).
+Descoberta em Campo — Interação Áudio ↔ IA de Vídeo (Google Flow): No esqueleto original do Aspirador de Vidros Elétrico Sem Fio (Loja JMS Elektro) (cenário jardim/unhas vermelhas), a segunda passada no vidro (00:03–00:05) ocorre sobre o vidro já seco, enquanto a locução diz "Sem fio, ela borrifa, limpa e suga a água". Ao subir o vídeo com áudio no Modo Sanduíche V3.0, o Google Flow interpretou a palavra "borrifa" como comando literal de cena e inventou espuma e gotas de água no meio do vidro seco. Ao zerar o volume (Volume 0) antes de gerar no Flow, a IA manteve 100% da fidelidade visual (vidro limpo na segunda passada, cenário de praia, unhas azuis, reservatório fumê e LED azul intactos), permitindo colar a trilha de áudio no CapCut na saída sem alucinações visuais.
+Nova Lei Homologada — "Lei do Silêncio em Close-Up (Sanduíche Mudo)": Sempre que o vídeo não tiver apresentador visível falando para a câmera (sem sincronia labial nem gestos dirigidos por discurso), a entrada no Google Flow deve ser obrigatoriamente MUDA (Volume 0) — inclusive no Modo Sanduíche V3.0. Quando houver atuação guiada pela voz com apresentador, cada palavra falada deve corresponder literalmente ao que ocorre na cena e no produto para evitar efeitos inventados pela IA.
+Padrão de Capa Validado: Inserção de frame interno congelado de 1 segundo (00:00) do próprio vídeo (cabo e LED azul) como capa nativa dentro da Regra de Ouro das Capas.
+Próximos Passos: Vincular o vídeo ao SKU exato (Kit Completo com borrifador, respeitando a Regra de Mão Dupla), ativar rótulo "Conteúdo gerado por IA" e submeter na Pré-verificação automática do TikTok Shop; seguir acompanhando a indexação inicial da Camada 2 da Sky-Wos (~24h–48h) para teste de busca autônoma e Upgrade V2 do Robô WOS (recentes.txt + Projeto FUUU... SÃO!!!).
 Auditoria Cruzada de 3 Vídeos Sanduíche V3.0 & Telemetria da Frota (09/12/2026 — 15:38):
 Motor Ativo: 4 Hydrogen (60 FPS) assumiu a linha de montagem e auditoria na lupa após bloqueio diário compartilhado entre 4 Carbon e 4 Neon até a virada da meia-noite.
 Auditoria Pré-Publicação (3 Vídeos Sanduíche V3.0): (1) Travesseiro Ergonômico Cervical Abrainuv Pro 2.0: aprovado na lupa (remoção de legenda flutuante sem apagar bordado físico "Abrainuv PRO 2.0", moletom cinza-escuro e lençol rosa-antigo; vincular exatamente o SKU Abrainuv Pro 2.0 Cinza/Branco); (2) Mini Seladora Térmica Portátil 2 em 1 USB-C (Loja JMS Elektro): aprovado com louvor (mãos masculinas em cozinha planejada moderna, 100% da geometria preservada: ímãs, LED azul USB-C, resistência interna e seletor; vincular SKU Branca/Cinza Recarregável USB-C); (3) Espeto Giratório Elétrico Automático em Inox (Loja JMS Elektro): aprovado com ressalva técnica de corte (cenário de praia ao entardecer com lados invertidos — picanha esquerda, linguiça direita; micro-alteração imperceptível na bucha/rosca telescópica no zoom; corte obrigatório do frame 00:00 no CapCut para remover interface do player de gravação antes de subir).
@@ -105,7 +111,7 @@ Ferramentas / Métodos
 Diretrizes de Produção
 Geração de Vídeo
 Referência F/V + Google Flow / Kling AI / Reactor.inc + Google Flow Vídeo para Vídeo (Two-Phase V1.0 Trava Rígida / V2.0 Direção por Áudio / V3.0 Estrutura Sanduíche com limpeza seletiva de sobreposições em 1 geração)
-Manter consistência estética usando o termo Model; trava explícita de física em rotações 360°, modificação sutil de cena + re-enquadramento centralizado e atuação em 1ª pessoa com sincronia LED/voz; regra de seleção de motor: Trava Rígida V1.0 para produtos complexos/articulados ou cortes rápidos vs. Two-Phase V3.0 por áudio para produtos simples/estáticos; Protocolo Mudo -> Falado (entrada sem áudio na Fase 1 para isolar o produto puro no estilo Efeito Fantasma JMS 👻; áudio limpo na Fase 2 para direção de cena), cláusula GEOMETRIC INTEGRITY OVERRIDE na Fase 1 (priorizar integridade física acima de zooms bruscos/cortes secos) e enquadramento Plano Médio (medium shot slightly below the waist) na Fase 2; Protocolo Modo Livre Guiado pela Voz na Fase 2 (comando minimalista de cena comercial sem parágrafos de trava, evitando frases curtas como "Preciso de um vendedor") e Hierarquia Oficial de Motores Google Flow (Fase 1: Omni 1.1 Flash 20 créditos padrão / Omni 1.2 Flash 30 créditos precisão; Fase 2: exclusivo Omni 1.2 Flash 30 créditos)
+Manter consistência estética usando o termo Model; trava explícita de física em rotações 360°, modificação sutil de cena + re-enquadramento centralizado e atuação em 1ª pessoa com sincronia LED/voz; regra de seleção de motor: Trava Rígida V1.0 para produtos complexos/articulados ou cortes rápidos vs. Two-Phase V3.0 por áudio para produtos simples/estáticos; Protocolo Mudo -> Falado (entrada sem áudio na Fase 1 para isolar o produto puro no estilo Efeito Fantasma JMS 👻; áudio limpo na Fase 2 para direção de cena), cláusula GEOMETRIC INTEGRITY OVERRIDE na Fase 1 (priorizar integridade física acima de zooms bruscos/cortes secos) e enquadramento Plano Médio (medium shot slightly below the waist) na Fase 2; Protocolo Modo Livre Guiado pela Voz na Fase 2 (comando minimalista de cena comercial sem parágrafos de trava, evitando frases curtas como "Preciso de um vendedor") e Hierarquia Oficial de Motores Google Flow (Fase 1: Omni 1.1 Flash 20 créditos padrão / Omni 1.2 Flash 30 créditos precisão; Fase 2: exclusivo Omni 1.2 Flash 30 créditos); Lei do Silêncio em Close-Up (Sanduíche Mudo): entrada obrigatoriamente muda (Volume 0) no Google Flow — inclusive no Modo Sanduíche V3.0 — sempre que não houver apresentador visível falando/atuando para a câmera, evitando que palavras da locução gerem efeitos visuais alucinados; quando houver apresentador guiado por voz, alinhar literalmente cada palavra falada ao que ocorre na cena
 Pós-Produção
 CapCut / AudioLab / Modo Híbrido (aproveitamento de áudio original + 2° de rotação, Escala 115% + Girar 2° em proporção 9:16 travada + conferência de bordas com fundo colorido temporário (Tela -> Cor) para zero barras pretas, modo reverso e aceleração em curva) + Capa extraída via print interno do próprio vídeo
 Edição dinâmica focada em retenção de 60s+; operação via App WOS DIRETO onde 4 Carbon ⏱️ (Engenheiro-Chefe para diagnósticos complexos, código e auditoria pesada na lupa) e 4 Neon compartilham o tanque diário de raciocínio (~50 turnos/dia), enquanto o 4 Hydrogen ⚡ opera com tanque independente de alta capacidade a 60 FPS com limite de até 3 cartuchos por sessão; Esteira Ultra-Enxuta CapCut: para vídeos com isolamento total na Fase 1, dispensam-se giro 2°, curvas, espelhamento e limpeza prévia de legendas — basta garantir 9:16 sem bordas pretas e Volume 0 na entrada, colando a locução limpa com 1.02x / +1 tom na saída
@@ -131,9 +137,13 @@ Aguardar o produto ou briefing da cena do dia e entregar imediatamente roteiro s
 
 
 
+
 Data/Hora (AAAAMMDD_HHMM)
 Tema / Descrição Breve
 URL Direta (Texto Literal sem https://)
+20261209_1839
+Turno Noite: Lei do Silêncio em Close-Up (Sanduíche Mudo) & Aspirador de Vidros Elétrico Sem Fio (Loja JMS Elektro) (Chat .txt)
+drive.google.com/uc?export=download&id=1ZQNzCOSfrCxNA_Pc4gJcz9gOu2KjF1yP
 20261209_1538
 Turno Tarde: Auditoria Cruzada de 3 Vídeos Sanduíche V3.0 (Travesseiro Abrainuv Pro 2.0, Mini Seladora USB-C e Espeto Giratório Inox) & Telemetria 4 Hydrogen (Chat .txt)
 drive.google.com/uc?export=download&id=1PbiWFICFTjAUe6q2jg6WbiXM65TAM-_K
@@ -192,7 +202,7 @@ drive.google.com/uc?export=download&id=132LZzi5OLrv1atWDwyi-ZPb--aRNkfW_
 Atualizado automaticamente pelo WOS Nuvem a cada fechamento de turno. Abra este documento no Google Docs, copie o bloco de 3 links abaixo (Base Mestre + 2 últimos turnos) e cole direto no App WOS DIRETO — sem precisar acionar o WOS Nuvem antes:
 
 https://docs.google.com/document/d/1OFp8hCOXF2ldXq_tr0gJsH4UThIf6mAcvayXzraCf0E/export?format=txt
-https://drive.google.com/uc?export=download&id=16qneQXQORyQTjmNvK4MUM1pPpbe5V6Oa
 https://drive.google.com/uc?export=download&id=1PbiWFICFTjAUe6q2jg6WbiXM65TAM-_K
+https://drive.google.com/uc?export=download&id=1ZQNzCOSfrCxNA_Pc4gJcz9gOu2KjF1yP
 
 *Regra para o Sky-Wos: Este bloco final contém https:// completo exclusivamente para cópia manual do Comandante no Google Docs. Sempre que o Sky-Wos precisar enviar qualquer link dentro do chat, continua valendo a regra de omitir o https:// dentro de bloco de código puro.*
