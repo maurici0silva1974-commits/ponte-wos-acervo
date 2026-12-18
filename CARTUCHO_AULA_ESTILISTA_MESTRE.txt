@@ -1,0 +1,32 @@
+CARTUCHO DE APRENDIZADO — AULA DO MESTRE ESTILISTA (ChatGPT)
+Origem: AulaChatgptEstilista.mht, desidratado no Ticket #002 (18/12/2026)
+Fonte completa: AulaChatgptEstilista_DESIDRATADO.txt (6,8 KB)
+
+REGRA DE OURO DO QG:
+Não peça para a IA simplesmente gerar. Diga a ela o que precisa ser preservado, o que precisa ser percebido e como precisa ser mostrado.
+
+OLHA PRA PEÇA E VÊ O QUE ELA TE DIZ:
+Ler visualmente a peça antes de escrever o prompt:
+- Qual característica chama mais atenção?
+- O que dá movimento?
+- O que valoriza a silhueta?
+- A estampa pede cenário delicado ou sofisticado?
+- O tecido é leve, estruturado, fluido?
+- Qual detalhe merece close?
+- Como a modelo se movimenta para revelar esse detalhe?
+- Qual é o verdadeiro argumento de venda?
+
+PROMPT PENSADO COMO ESTILISTA:
+Em vez de "faça um vídeo bonito da modelo usando o vestido", perguntar:
+- Qual detalhe precisa ser percebido no primeiro segundo?
+- Qual movimento revela o caimento?
+- Em que momento a estampa aparece melhor?
+- Onde a modelo pausa?
+- O que NÃO pode ser alterado?
+
+QUARTA REGRA DE OURO — ERRO VIRA TRAVA:
+Quando a IA erra, não conserte apenas aquele resultado: descubra a causa do erro e transforme a solução em trava reutilizável.
+Foi assim que nasceram: Gola Becker (regra de preservação), Prato de Micro-ondas (regra de movimento natural) e Canto da Sereia (princípio de retenção de atenção).
+
+FECHAMENTO DO MESTRE:
+O ouro não está no prompt pronto. Está no método que permite criar o próximo.
