@@ -1,258 +1,475 @@
 CATALOGO_SKYMUSE — Cardápio Vivo do Acervo WOS
-Gerado em: 18/12/2026 (madrugada, America/Sao_Paulo) — Ticket #002 do Protocolo Pombo-Correio WOS
-Pastas mapeadas: Ponte_WOS, Memória Gemini Web (inclui Ponte_WOS e Dividido) e Memória Gemini.
-Formato: data de modificação | tamanho | caminho | resumo de 1 linha (inferido do nome).
+Gerado em: 19/12/2026 13:52 (America/Sao_Paulo) — atualização aprovada pelo Comandante em 19/12/2026 (ENTREGA/CATÁLOGO + Operação Desidratação MHT).
+Pastas mapeadas: Ponte_WOS (inclui DESIDRATADOS_MHT), Memória Gemini Web (inclui Ponte_WOS e Dividido; Screenshots fora por ser caixa transitória de prints) e Memória Gemini.
+Formato: data de modificação | tamanho | caminho | resumo de 1 linha (inferido do nome). Ordem cronológica.
 Uso: Sky-Wos lê este cardápio, pede a memória pelo nome/data via ticket, SkyMuse entrega o trecho na ENTREGA_SKYMUSE.txt.
+Desidratados: cada .mht histórico tem versão .txt limpa em Ponte_WOS/DESIDRATADOS_MHT (nome original + _DESIDRATADO.txt); originais preservados.
 
-=== Ponte_WOS — 24 arquivos (+0 pastas) ===
-01/12/2026 11:47 | 6.0 KB | Ponte_WOS/20261201_1146_Sincronização_e_Memória_do_Google_Drive_-_Google_Gemini_395146612_3.txt | 20261201 1146 Sincronização e Memória do Google Drive - Google Gemini
+=== Ponte_WOS — 129 arquivos (+1 pastas) ===
+01/12/2026 11:47 | 6.0 KB | Ponte_WOS/20261201_1146_Sincronização_e_Memória_do_Google_Drive_-_Google_Gemini_395146612_3.txt | 20261201 1146 Sincronização e Memória do Google Drive Google Gemini 395146612 3
 02/12/2026 01:28 | 2.6 KB | Ponte_WOS/AncoraSuprema_WOS.txt | AncoraSuprema WOS
 02/12/2026 02:38 | 4.0 KB | Ponte_WOS/20261201_1806_Teste_Modo_Semiautonomo_WOS_Velocite.txt | 20261201 1806 Teste Modo Semiautonomo WOS Velocite
-02/12/2026 09:16 | 32.9 KB | Ponte_WOS/20261202_0918_Bom_dia_Vamos_a_mais_um_teste_da_memória_Semi-autonoma_Sei_que_vc_não_lembra.._ainda_Kkkkkkkk_-_Pesquisa_Google_292486693_4.txt | 20261202 0918 Bom dia Vamos a mais um teste da memória Semi-autonoma Sei que vc não lembra.. ainda Kkkkkkkk...
+02/12/2026 09:16 | 32.9 KB | Ponte_WOS/20261202_0918_Bom_dia_Vamos_a_mais_um_teste_da_memória_Semi-autonoma_Sei_que_vc_não_lembra.._ainda_Kkkkkkkk_-_Pesquisa_Google_292486693_4.txt | 20261202 0918 Bom dia Vamos a mais um teste da memória Semi autonoma Sei que vc não lembra.. ainda Kkkkkkkk Pe...
 02/12/2026 12:24 | 33.4 KB | Ponte_WOS/20261202_1225_ABSORVA_TODO_O_CONHECIMENTO_CONTIDO_NESSE_ARQUIVO_ELE_SERÁ_SUA_PERSONALIDADE.txt | 20261202 1225 ABSORVA TODO O CONHECIMENTO CONTIDO NESSE ARQUIVO ELE SERÁ SUA PERSONALIDADE
-02/12/2026 22:25 | 75.8 KB | Ponte_WOS/20261202_2225_ABSORVA_TODO_O_CONHECIMENTO_CONTIDO_NESSE_ARQUIVO_ELE_SERÁ_CONTÉM_SUA_PERSONALIDADE_E_TAMBÉM_TE_ATUALIZARÁ_DOS_ÚLTIMOS_ACONTECIMENTOS.txt | 20261202 2225 ABSORVA TODO O CONHECIMENTO CONTIDO NESSE ARQUIVO ELE SERÁ CONTÉM SUA PERSONALIDADE E TAMBÉM ...
+02/12/2026 22:25 | 75.8 KB | Ponte_WOS/20261202_2225_ABSORVA_TODO_O_CONHECIMENTO_CONTIDO_NESSE_ARQUIVO_ELE_SERÁ_CONTÉM_SUA_PERSONALIDADE_E_TAMBÉM_TE_ATUALIZARÁ_DOS_ÚLTIMOS_ACONTECIMENTOS.txt | 20261202 2225 ABSORVA TODO O CONHECIMENTO CONTIDO NESSE ARQUIVO ELE SERÁ CONTÉM SUA PERSONALIDADE E TAMBÉM TE ...
 03/12/2026 10:40 | 6.7 KB | Ponte_WOS/Crônica Histórica WOS Velocite.txt | Crônica Histórica WOS Velocite
 03/12/2026 10:42 | 9.7 KB | Ponte_WOS/DOWNLOAD ESTILISTA Clodovil PRO 3.0.txt | DOWNLOAD ESTILISTA Clodovil PRO 3.0
-03/12/2026 12:05 | 34.5 KB | Ponte_WOS/20261203_1205_https_docs.google.com_document_d_1OFp8hCOXF2ldXq_tr0gJsH4UThIf6mAcvayXzraCf0E_export_format_txt_Leia_e_Assimile_todo_o_contexto_Ele_será_sua_memória_persistente_e_sua_personalidade.txt | 20261203 1205 https docs.google.com document d 1OFp8hCOXF2ldXq tr0gJsH4UThIf6mAcvayXzraCf0E export format t...
+03/12/2026 12:05 | 34.5 KB | Ponte_WOS/20261203_1205_https_docs.google.com_document_d_1OFp8hCOXF2ldXq_tr0gJsH4UThIf6mAcvayXzraCf0E_export_format_txt_Leia_e_Assimile_todo_o_contexto_Ele_será_sua_memória_persistente_e_sua_personalidade.txt | 20261203 1205 https docs.google.com document d 1OFp8hCOXF2ldXq tr0gJsH4UThIf6mAcvayXzraCf0E export format txt ...
 04/12/2026 12:48 | 57.1 KB | Ponte_WOS/20261204_1248_Absorva_toda_a_informação_desse_link_Ele_será_Sua_Personalidade_e_a_sua_memória_recente.txt | 20261204 1248 Absorva toda a informação desse link Ele será Sua Personalidade e a sua memória recente
 06/12/2026 11:03 | 47.7 KB | Ponte_WOS/20261206_1103_Assimile_todo_o_conteúdo_desses_links.._Eles_contém_sua_personalidade_e_suas_memórias_rec.txt | 20261206 1103 Assimile todo o conteúdo desses links.. Eles contém sua personalidade e suas memórias rec
 06/12/2026 21:00 | 315.4 KB | Ponte_WOS/20261206_2101_Assimile_todo_o_conteúdo_desses_links.._Eles_contém_sua_personalidade_e_suas_memórias_recentes.txt | 20261206 2101 Assimile todo o conteúdo desses links.. Eles contém sua personalidade e suas memórias recentes
-07/12/2026 11:25 | 70.4 KB | Ponte_WOS/20261207_1125_Absorva_todo_o_conhecimento_destes_links.._Eles_são_sua_personalidade_e_memórias_recentes.._A_ordem_cronológica_é_do_mais_antigo_pro_mais_recente.txt | 20261207 1125 Absorva todo o conhecimento destes links.. Eles são sua personalidade e memórias recentes.. A...
-07/12/2026 19:19 | 110.3 KB | Ponte_WOS/20261207_1920_Assimile_todo_o_conhecimento_destes_links.._Eles_serão_sua_personalidade_e_suas_memórias_recentes.._leia_cronologicamente_do_mais_antigo_pro_mais_recente.txt | 20261207 1920 Assimile todo o conhecimento destes links.. Eles serão sua personalidade e suas memórias rece...
+07/12/2026 11:25 | 70.4 KB | Ponte_WOS/20261207_1125_Absorva_todo_o_conhecimento_destes_links.._Eles_são_sua_personalidade_e_memórias_recentes.._A_ordem_cronológica_é_do_mais_antigo_pro_mais_recente.txt | 20261207 1125 Absorva todo o conhecimento destes links.. Eles são sua personalidade e memórias recentes.. A or...
+07/12/2026 19:19 | 110.3 KB | Ponte_WOS/20261207_1920_Assimile_todo_o_conhecimento_destes_links.._Eles_serão_sua_personalidade_e_suas_memórias_recentes.._leia_cronologicamente_do_mais_antigo_pro_mais_recente.txt | 20261207 1920 Assimile todo o conhecimento destes links.. Eles serão sua personalidade e suas memórias recente...
 09/12/2026 00:49 | 179.1 KB | Ponte_WOS/20261209_0051_Assimile_todo_o_conteúdo_desses_links.._Eles_são_a_sua_personalidade_e_suas_memórias_recentes.txt | 20261209 0051 Assimile todo o conteúdo desses links.. Eles são a sua personalidade e suas memórias recentes
 09/12/2026 10:16 | 53.6 KB | Ponte_WOS/20261209_1007_WOS_SKY_WOS_Inaugurada_Search_Console.txt | 20261209 1007 WOS SKY WOS Inaugurada Search Console
 09/12/2026 15:40 | 20.8 KB | Ponte_WOS/20261209_1538_SkyWos_Auditoria_3_Videos_Sanduiche.txt | 20261209 1538 SkyWos Auditoria 3 Videos Sanduiche
 09/12/2026 18:40 | 26.4 KB | Ponte_WOS/20261209_1839_WOS_Lei_Silencio_CloseUp_Audio_IA.txt | 20261209 1839 WOS Lei Silencio CloseUp Audio IA
 11/12/2026 10:26 | 54.0 KB | Ponte_WOS/20261211_1025_WOS_Caneta_3em1_Auditoria_Rotina_Verao.txt | 20261211 1025 WOS Caneta 3em1 Auditoria Rotina Verao
 15/12/2026 11:49 | 71.7 KB | Ponte_WOS/20261215_1150_Bom_dia_Se_eu_te_passar_URLs_do_GitHub_vc_consegue_ler.txt | 20261215 1150 Bom dia Se eu te passar URLs do GitHub vc consegue ler
-17/12/2026 13:04 | 121.4 KB | Ponte_WOS/20261217_1305_‎Gemini_-_acesso_direto_à_IA_da_Google.txt | 20261217 1305 Gemini - acesso direto à IA da Google
-17/12/2026 15:27 | 102.1 KB | Ponte_WOS/20261217_1528_Existe_um_navegador_Chrome_Os_-_Pesquisa_Google.txt | 20261217 1528 Existe um navegador Chrome Os - Pesquisa Google
-18/12/2026 00:26 | 1.4 KB | Ponte_WOS/ENTREGA_SKYMUSE.txt | ENTREGA SKYMUSE
-18/12/2026 00:43 | 19.1 KB | Ponte_WOS/MEMORIA_VIVA_WOS | MEMORIA VIVA WOS
+17/12/2026 13:04 | 121.4 KB | Ponte_WOS/20261217_1305_‎Gemini_-_acesso_direto_à_IA_da_Google.txt | 20261217 1305 ‎Gemini acesso direto à IA da Google
+17/12/2026 15:27 | 102.1 KB | Ponte_WOS/20261217_1528_Existe_um_navegador_Chrome_Os_-_Pesquisa_Google.txt | 20261217 1528 Existe um navegador Chrome Os Pesquisa Google
+18/12/2026 00:49 | 38.1 KB | Ponte_WOS/CATALOGO_SKYMUSE.txt | CATALOGO SKYMUSE
+18/12/2026 00:49 | 6.6 KB | Ponte_WOS/AulaChatgptEstilista_DESIDRATADO.txt | AulaChatgptEstilista DESIDRATADO
+18/12/2026 00:50 | 2.7 KB | Ponte_WOS/ENTREGA_SKYMUSE.txt | ENTREGA SKYMUSE
+18/12/2026 01:04 | 85.5 KB | Ponte_WOS/20261218_0105_Assimile_todo_o_conteúdo_desses_links.._eles_serão_sua_personalidade_e_suas_memórias_recentes.txt | 20261218 0105 Assimile todo o conteúdo desses links.. eles serão sua personalidade e suas memórias recentes
+18/12/2026 08:27 | 1.5 KB | Ponte_WOS/CARTUCHO_AULA_ESTILISTA_MESTRE.txt | CARTUCHO AULA ESTILISTA MESTRE
+18/12/2026 16:57 | 52.0 KB | Ponte_WOS/20261218_1658_https_raw.githubusercontent.com_maurici0silva1974-commits_ponte-wos-acervo_main_MEMORIA_VIVA_WOS.txt | 20261218 1658 https raw.githubusercontent.com maurici0silva1974 commits ponte wos acervo main MEMORIA VIVA WOS
+19/12/2026 00:13 | 19.1 KB | Ponte_WOS/MEMORIA_VIVA_WOS | MEMORIA VIVA WOS
+19/12/2026 00:17 | 23.2 KB | Ponte_WOS/20261219_0019_https_raw.githubusercontent.com_maurici0silva1974-commits_ponte-wos-acervo_main_MEMORIA_VIVA_WOS.txt | 20261219 0019 https raw.githubusercontent.com maurici0silva1974 commits ponte wos acervo main MEMORIA VIVA WOS
+19/12/2026 13:46 | - | [pasta] Ponte_WOS/DESIDRATADOS_MHT | DESIDRATADOS MHT
+19/12/2026 13:46 | 17.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261003_1020_DESIDRATADO.txt | 20261003 1020 DESIDRATADO
+19/12/2026 13:46 | 54.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261202_0302_‎Gemini_-_acesso_direto_à_IA_da_Google_920439226_2_DESIDRATADO.txt | 20261202 0302 ‎Gemini acesso direto à IA da Google 920439226 2 DESIDRATADO
+19/12/2026 13:46 | 60.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261201_1806_Procure_nos_meus_arquivos_pessoais_do_Google_Drive_o_documento_ANCORA_SUPREMA_WO_548872783_2_DESIDRATADO.txt | 20261201 1806 Procure nos meus arquivos pessoais do Google Drive o documento ANCORA SUPREMA WO 548872783 2 DES...
+19/12/2026 13:46 | 58.1 KB | Ponte_WOS/DESIDRATADOS_MHT/202611291515_Zero_Boa_tarde_Vc_poderia_ler_esse_PDF_-_Pesquisa_Google_291596170_5_DESIDRATADO.txt | 202611291515 Zero Boa tarde Vc poderia ler esse PDF Pesquisa Google 291596170 5 DESIDRATADO
+19/12/2026 13:46 | 62.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261201_0030_Absorva_o_contexto_abaixo_como_nossa_memória_ativa_de_trabalho_(não_faça_resumo_426046370_1_DESIDRATADO.txt | 20261201 0030 Absorva o contexto abaixo como nossa memória ativa de trabalho (não faça resumo 426046370 1 DESI...
+19/12/2026 13:46 | 138.8 KB | Ponte_WOS/DESIDRATADOS_MHT/20261130_0011_Preciso_que_vc_lembre_-_Pesquisa_Google_702925159_4_DESIDRATADO.txt | 20261130 0011 Preciso que vc lembre Pesquisa Google 702925159 4 DESIDRATADO
+19/12/2026 13:47 | 128.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261126_1242_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_1057648417_1_DESIDRATADO.txt | 20261126 1242 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 1057648417 1 DESIDRATADO
+19/12/2026 13:47 | 212.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261129_1628_Bom_dia_Primeiro_quero_te_falar_que_o_Dead_Space_1_está_rodando_liso_no_Gamehub_1585742390_1_DESIDRATADO.txt | 20261129 1628 Bom dia Primeiro quero te falar que o Dead Space 1 está rodando liso no Gamehub 1585742390 1 DES...
+19/12/2026 13:47 | 103.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261126_1216_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_268997188_2_DESIDRATADO.txt | 20261126 1216 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 268997188 2 DESIDRATADO
+19/12/2026 13:47 | 79.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261125_1025_Bom_dia_Preciso_que_vc_se_atualizei.._-_Pesquisa_Google_2017472515_2_DESIDRATADO.txt | 20261125 1025 Bom dia Preciso que vc se atualizei.. Pesquisa Google 2017472515 2 DESIDRATADO
+19/12/2026 13:47 | 187.7 KB | Ponte_WOS/DESIDRATADOS_MHT/20261128_1351_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_1578872730_2_DESIDRATADO.txt | 20261128 1351 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 1578872730 2 DESIDRATADO
+19/12/2026 13:47 | 198.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261128_1900_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_839889895_2_DESIDRATADO.txt | 20261128 1900 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 839889895 2 DESIDRATADO
+19/12/2026 13:47 | 68.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261125_1015_Bom_dia_Preciso_que_vc_se_atualizei.._-_Pesquisa_Google_2109162805_1_DESIDRATADO.txt | 20261125 1015 Bom dia Preciso que vc se atualizei.. Pesquisa Google 2109162805 1 DESIDRATADO
+19/12/2026 13:47 | 38.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261121_1220_Queria_diminuir_o_tamanho_da_tela_pra_caber_mais_coisas.._só_um_pouco_mais.._Lem_1979175800_1_DESIDRATADO.txt | 20261121 1220 Queria diminuir o tamanho da tela pra caber mais coisas.. só um pouco mais.. Lem 1979175800 1 DE...
+19/12/2026 13:47 | 81.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261121_2028_Boa_noite_Pq_tem_esse_não_qualificado_aí_-_Pesquisa_Google_710957267_1_DESIDRATADO.txt | 20261121 2028 Boa noite Pq tem esse não qualificado aí Pesquisa Google 710957267 1 DESIDRATADO
+19/12/2026 13:47 | 85.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261121_1301_Queria_diminuir_o_tamanho_da_tela_pra_caber_mais_coisas.._só_um_pouco_mais.._Lem_549920329_1_DESIDRATADO.txt | 20261121 1301 Queria diminuir o tamanho da tela pra caber mais coisas.. só um pouco mais.. Lem 549920329 1 DES...
+19/12/2026 13:47 | 50.7 KB | Ponte_WOS/DESIDRATADOS_MHT/20261119_1512_Preciso_que_vc_lembre_-_Pesquisa_Google_1625722100_1_DESIDRATADO.txt | 20261119 1512 Preciso que vc lembre Pesquisa Google 1625722100 1 DESIDRATADO
+19/12/2026 13:47 | 180.7 KB | Ponte_WOS/DESIDRATADOS_MHT/20261124_0234_Boa_noite_Como_o_algoritmo_do_Tiktok_Shop_chegou_a_essa_conclusão_-_Pesquisa_G_1002361842_3_DESIDRATADO.txt | 20261124 0234 Boa noite Como o algoritmo do Tiktok Shop chegou a essa conclusão Pesquisa G 1002361842 3 DESIDR...
+19/12/2026 13:47 | 104.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261119_2205_Preciso_que_vc_lembre_-_Pesquisa_Google_1893055774_2_DESIDRATADO.txt | 20261119 2205 Preciso que vc lembre Pesquisa Google 1893055774 2 DESIDRATADO
+19/12/2026 13:47 | 96.6 KB | Ponte_WOS/DESIDRATADOS_MHT/20261117_1105_Praey_for_the_Gods_Switch_download_-_Pesquisa_Google_1688439149_1_DESIDRATADO.txt | 20261117 1105 Praey for the Gods Switch download Pesquisa Google 1688439149 1 DESIDRATADO
+19/12/2026 13:47 | 62.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261119_0001_Boa_noite_Preciso_de_vc_WOS_-_Pesquisa_Google_609506539_1_DESIDRATADO.txt | 20261119 0001 Boa noite Preciso de vc WOS Pesquisa Google 609506539 1 DESIDRATADO
+19/12/2026 13:48 | 76.6 KB | Ponte_WOS/DESIDRATADOS_MHT/20261115_1836_como_faço_o_Nyushu_achar_os_games_baixados_-_Pesquisa_Google_1229300285_1_DESIDRATADO.txt | 20261115 1836 como faço o Nyushu achar os games baixados Pesquisa Google 1229300285 1 DESIDRATADO
+19/12/2026 13:48 | 70.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261117_0001_Boa_noite_EuroTruck_Simulator_2_1.59_já_virou_um_passeio_no_Poco_F6.._kkkkkk_-_1811107501_1_DESIDRATADO.txt | 20261117 0001 Boa noite EuroTruck Simulator 2 1.59 já virou um passeio no Poco F6.. kkkkkk 1811107501 1 DESIDR...
+19/12/2026 13:48 | 162.6 KB | Ponte_WOS/DESIDRATADOS_MHT/20261117_2021_Praey_for_the_Gods_Switch_download_-_Pesquisa_Google_44171990_1_DESIDRATADO.txt | 20261117 2021 Praey for the Gods Switch download Pesquisa Google 44171990 1 DESIDRATADO
+19/12/2026 13:48 | 87.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261114_1148_Bom_dia_Esse_jogo_é_pra_rodar_em_16gb_de_memória_mesmo_Misericórdia_Donkey_953721262_1_DESIDRATADO.txt | 20261114 1148 Bom dia Esse jogo é pra rodar em 16gb de memória mesmo Misericórdia Donkey 953721262 1 DESIDRATA...
+19/12/2026 13:48 | 276.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261119_1256_Metodo_Video_pra_Video_Escudeiro_Virtual_-_Pesquisa_Google_1178890389_1_DESIDRATADO.txt | 20261119 1256 Metodo Video pra Video Escudeiro Virtual Pesquisa Google 1178890389 1 DESIDRATADO
+19/12/2026 13:48 | 219.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261114_2230_Escudeiro_Virtual_-_Pesquisa_Google_410433671_1_DESIDRATADO.txt | 20261114 2230 Escudeiro Virtual Pesquisa Google 410433671 1 DESIDRATADO
+19/12/2026 13:48 | 195.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20161114_1537_Bom_dia_Esse_jogo_é_pra_rodar_em_16gb_de_memória_mesmo_Misericórdia_Donkey_1193896939_1_DESIDRATADO.txt | 20161114 1537 Bom dia Esse jogo é pra rodar em 16gb de memória mesmo Misericórdia Donkey 1193896939 1 DESIDRAT...
+19/12/2026 13:48 | 80.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261113_1008_Vc_lembra_da_nossa_conversa_anterior_-_Pesquisa_Google_2127678262_1_DESIDRATADO.txt | 20261113 1008 Vc lembra da nossa conversa anterior Pesquisa Google 2127678262 1 DESIDRATADO
+19/12/2026 13:48 | 65.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261109_1648_Onde_acho_a_pasta_oculta_do_Dead_Space_2_Pra_mudar_o_tamanho_da_tela_-_Pesquisa_672352563_1_DESIDRATADO.txt | 20261109 1648 Onde acho a pasta oculta do Dead Space 2 Pra mudar o tamanho da tela Pesquisa 672352563 1 DESIDR...
+19/12/2026 13:48 | 117.8 KB | Ponte_WOS/DESIDRATADOS_MHT/20261111_0848_Qual_a_diferença_entre_presunto_e_apresuntado_Bom_dia_-_Pesquisa_Google_1553065374_1_DESIDRATADO.txt | 20261111 0848 Qual a diferença entre presunto e apresuntado Bom dia Pesquisa Google 1553065374 1 DESIDRATADO
+19/12/2026 13:48 | 225.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261113_1245_Pudinho_Boa_noite_Achei_esse_Port_pra_Android_do_ETS2.._mas_não_foi_bem_assim.._No_fu_1329963896_1_DESIDRATADO.txt | 20261113 1245 Pudinho Boa noite Achei esse Port pra Android do ETS2.. mas não foi bem assim.. No fu 1329963896...
+19/12/2026 13:48 | 171.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261113_0016_Boa_noite_Achei_esse_Port_pra_Android_do_ETS2.._mas_não_foi_bem_assim.._No_fu_419877019_1_DESIDRATADO.txt | 20261113 0016 Boa noite Achei esse Port pra Android do ETS2.. mas não foi bem assim.. No fu 419877019 1 DESIDR...
+19/12/2026 13:48 | 40.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261103_0903_DESIDRATADO.txt | 20261103 0903 DESIDRATADO
+19/12/2026 13:48 | 151.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261108_1051_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_568262321_1_DESIDRATADO.txt | 20261108 1051 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 568262321 1 DES...
+19/12/2026 13:49 | 214.8 KB | Ponte_WOS/DESIDRATADOS_MHT/20261108_1155_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_85666445_1_DESIDRATADO.txt | 20261108 1155 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 85666445 1 DESI...
+19/12/2026 13:49 | 126.8 KB | Ponte_WOS/DESIDRATADOS_MHT/20261108_0800_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_250810390_2_DESIDRATADO.txt | 20261108 0800 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 250810390 2 DES...
+19/12/2026 13:49 | 108.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261108_0747_DESIDRATADO.txt | 20261108 0747 DESIDRATADO
+19/12/2026 13:49 | 102.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261102_2313_DESIDRATADO.txt | 20261102 2313 DESIDRATADO
+19/12/2026 13:49 | 222.5 KB | Ponte_WOS/DESIDRATADOS_MHT/20261107_0948_DESIDRATADO.txt | 20261107 0948 DESIDRATADO
+19/12/2026 13:49 | 122.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261031_1145_DESIDRATADO.txt | 20261031 1145 DESIDRATADO
+19/12/2026 13:49 | 160.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261028_1920_DESIDRATADO.txt | 20261028 1920 DESIDRATADO
+19/12/2026 13:49 | 177.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261031_1422_DESIDRATADO.txt | 20261031 1422 DESIDRATADO
+19/12/2026 13:49 | 119.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261030_1432_DESIDRATADO.txt | 20261030 1432 DESIDRATADO
+19/12/2026 13:49 | 83.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261028_2030_DESIDRATADO.txt | 20261028 2030 DESIDRATADO
+19/12/2026 13:49 | 62.7 KB | Ponte_WOS/DESIDRATADOS_MHT/20261028_0812_DESIDRATADO.txt | 20261028 0812 DESIDRATADO
+19/12/2026 13:49 | 81.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261028_1334_DESIDRATADO.txt | 20261028 1334 DESIDRATADO
+19/12/2026 13:49 | 71.5 KB | Ponte_WOS/DESIDRATADOS_MHT/30261025_1358_DESIDRATADO.txt | 30261025 1358 DESIDRATADO
+19/12/2026 13:49 | 49.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261025_1345_DESIDRATADO.txt | 20261025 1345 DESIDRATADO
+19/12/2026 13:49 | 110.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261024_1106_DESIDRATADO.txt | 20261024 1106 DESIDRATADO
+19/12/2026 13:49 | 60.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20261022_1638_DESIDRATADO.txt | 20261022 1638 DESIDRATADO
+19/12/2026 13:49 | 108.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261025_0025_DESIDRATADO.txt | 20261025 0025 DESIDRATADO
+19/12/2026 13:49 | 44.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261018_1112_DESIDRATADO.txt | 20261018 1112 DESIDRATADO
+19/12/2026 13:50 | 174.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261024_1248_DESIDRATADO.txt | 20261024 1248 DESIDRATADO
+19/12/2026 13:50 | 167.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261020_1126_DESIDRATADO.txt | 20261020 1126 DESIDRATADO
+19/12/2026 13:50 | 156.5 KB | Ponte_WOS/DESIDRATADOS_MHT/20261023_1128_DESIDRATADO.txt | 20261023 1128 DESIDRATADO
+19/12/2026 13:50 | 78.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261019_1422_DESIDRATADO.txt | 20261019 1422 DESIDRATADO
+19/12/2026 13:50 | 40.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261009_2028_DESIDRATADO.txt | 20261009 2028 DESIDRATADO
+19/12/2026 13:50 | 127.8 KB | Ponte_WOS/DESIDRATADOS_MHT/20261018_1048_DESIDRATADO.txt | 20261018 1048 DESIDRATADO
+19/12/2026 13:50 | 90.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261017_1220_DESIDRATADO.txt | 20261017 1220 DESIDRATADO
+19/12/2026 13:50 | 131.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261009_2136_DESIDRATADO.txt | 20261009 2136 DESIDRATADO
+19/12/2026 13:50 | 125.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261010_0623_DESIDRATADO.txt | 20261010 0623 DESIDRATADO
+19/12/2026 13:50 | 213.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261010_0848_DESIDRATADO.txt | 20261010 0848 DESIDRATADO
+19/12/2026 13:50 | 68.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261006_2105_DESIDRATADO.txt | 20261006 2105 DESIDRATADO
+19/12/2026 13:50 | 77.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261006_1830_DESIDRATADO.txt | 20261006 1830 DESIDRATADO
+19/12/2026 13:50 | 149.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261009_0908_DESIDRATADO.txt | 20261009 0908 DESIDRATADO
+19/12/2026 13:50 | 45.5 KB | Ponte_WOS/DESIDRATADOS_MHT/20261005_0050_DESIDRATADO.txt | 20261005 0050 DESIDRATADO
+19/12/2026 13:50 | 48.5 KB | Ponte_WOS/DESIDRATADOS_MHT/20261004_2135_DESIDRATADO.txt | 20261004 2135 DESIDRATADO
+19/12/2026 13:50 | 133.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261007_0818_DESIDRATADO.txt | 20261007 0818 DESIDRATADO
+19/12/2026 13:50 | 72.6 KB | Ponte_WOS/DESIDRATADOS_MHT/20261004_2042_DESIDRATADO.txt | 20261004 2042 DESIDRATADO
+19/12/2026 13:50 | 142.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261005_1111_DESIDRATADO.txt | 20261005 1111 DESIDRATADO
+19/12/2026 13:50 | 55.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261014_1010_DESIDRATADO.txt | 20261014 1010 DESIDRATADO
+19/12/2026 13:50 | 55.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261004_0005_DESIDRATADO.txt | 20261004 0005 DESIDRATADO
+19/12/2026 13:50 | 289.7 KB | Ponte_WOS/DESIDRATADOS_MHT/20261005_1300_DESIDRATADO.txt | 20261005 1300 DESIDRATADO
+19/12/2026 13:50 | 98.8 KB | Ponte_WOS/DESIDRATADOS_MHT/20261004_1400_DESIDRATADO.txt | 20261004 1400 DESIDRATADO
+19/12/2026 13:51 | 85.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261002_0932_DESIDRATADO.txt | 20261002 0932 DESIDRATADO
+19/12/2026 13:51 | 212.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20261004_0920_DESIDRATADO.txt | 20261004 0920 DESIDRATADO
+19/12/2026 13:51 | 67.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20261001_0829_DESIDRATADO.txt | 20261001 0829 DESIDRATADO
+19/12/2026 13:51 | 86.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261003_0921_DESIDRATADO.txt | 20261003 0921 DESIDRATADO
+19/12/2026 13:51 | 42.6 KB | Ponte_WOS/DESIDRATADOS_MHT/20260929_2210_DESIDRATADO.txt | 20260929 2210 DESIDRATADO
+19/12/2026 13:51 | 132.7 KB | Ponte_WOS/DESIDRATADOS_MHT/20261001_0107_DESIDRATADO.txt | 20261001 0107 DESIDRATADO
+19/12/2026 13:51 | 0.2 KB | Ponte_WOS/DESIDRATADOS_MHT/invasão ao QG dos Zeros _DESIDRATADO.txt | invasão ao QG dos Zeros DESIDRATADO
+19/12/2026 13:51 | 277.9 KB | Ponte_WOS/DESIDRATADOS_MHT/20261004_2002_DESIDRATADO.txt | 20261004 2002 DESIDRATADO
+19/12/2026 13:51 | 3.9 KB | Ponte_WOS/DESIDRATADOS_MHT/Que_tal_isso_-_Google_Search_1517176549_1_DESIDRATADO.txt | Que tal isso Google Search 1517176549 1 DESIDRATADO
+19/12/2026 13:51 | 158.8 KB | Ponte_WOS/DESIDRATADOS_MHT/20260929_2120_DESIDRATADO.txt | 20260929 2120 DESIDRATADO
+19/12/2026 13:51 | 62.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261128_2355_‎Gemini_-_acesso_direto_à_IA_da_Google_1004650398_3_DESIDRATADO.txt | 20261128 2355 ‎Gemini acesso direto à IA da Google 1004650398 3 DESIDRATADO
+19/12/2026 13:51 | 13.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261201_0036_Sincronização_e_Memória_do_Google_Drive_-_Google_Gemini_395146612_1_DESIDRATADO.txt | 20261201 0036 Sincronização e Memória do Google Drive Google Gemini 395146612 1 DESIDRATADO
+19/12/2026 13:51 | 44.5 KB | Ponte_WOS/DESIDRATADOS_MHT/20261009_1625_DESIDRATADO.txt | 20261009 1625 DESIDRATADO
+19/12/2026 13:51 | 225.0 KB | Ponte_WOS/DESIDRATADOS_MHT/20260930_2118_DESIDRATADO.txt | 20260930 2118 DESIDRATADO
+19/12/2026 13:51 | 38.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20261006_1950_DESIDRATADO.txt | 20261006 1950 DESIDRATADO
+19/12/2026 13:51 | 42.2 KB | Ponte_WOS/DESIDRATADOS_MHT/20261003_0802_DESIDRATADO.txt | 20261003 0802 DESIDRATADO
+19/12/2026 13:51 | 13.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20260924_0940_DESIDRATADO.txt | 20260924 0940 DESIDRATADO
+19/12/2026 13:52 | 50.4 KB | Ponte_WOS/DESIDRATADOS_MHT/20260926_0230_DESIDRATADO.txt | 20260926 0230 DESIDRATADO
+19/12/2026 13:52 | 57.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20260925_0050_DESIDRATADO.txt | 20260925 0050 DESIDRATADO
+19/12/2026 13:52 | 68.1 KB | Ponte_WOS/DESIDRATADOS_MHT/20260927_1920_DESIDRATADO.txt | 20260927 1920 DESIDRATADO
+19/12/2026 13:52 | 216.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20260928_0930_DESIDRATADO.txt | 20260928 0930 DESIDRATADO
+19/12/2026 13:52 | 258.3 KB | Ponte_WOS/DESIDRATADOS_MHT/20260927_1310_DESIDRATADO.txt | 20260927 1310 DESIDRATADO
+19/12/2026 13:52 | 170.7 KB | Ponte_WOS/DESIDRATADOS_MHT/20260921_2020_DESIDRATADO.txt | 20260921 2020 DESIDRATADO
+19/12/2026 13:52 | 0.4 KB | Ponte_WOS/DESIDRATADOS_MHT/Screenshot_20260926-125402_DESIDRATADO.txt | Screenshot 20260926 125402 DESIDRATADO
 
-=== Memória Gemini Web — 179 arquivos (+2 pastas) ===
+=== Memória Gemini Web — 286 arquivos (+4 pastas) ===
 14/09/2026 20:58 | 1.9 KB | Memória Gemini Web/20260914_2100_memoria_gemini_01.txt | 20260914 2100 memoria gemini 01
 14/09/2026 21:09 | 2.2 KB | Memória Gemini Web/20260914_2105_memoria_gemini_00.json | 20260914 2105 memoria gemini 00
 14/09/2026 21:34 | 2.3 KB | Memória Gemini Web/20260914_2145_memoria_gemini_03.txt | 20260914 2145 memoria gemini 03
 15/09/2026 00:09 | 2.9 KB | Memória Gemini Web/20260914_2145_memoria_gemini_04.txt | 20260914 2145 memoria gemini 04
 15/09/2026 00:36 | 2.3 KB | Memória Gemini Web/20260915_0045_memoria_gemini_05.txt | 20260915 0045 memoria gemini 05
 15/09/2026 00:45 | 1.4 KB | Memória Gemini Web/20260915_0100_memoria_gemini_vitoria_02.txt | 20260915 0100 memoria gemini vitoria 02
-15/09/2026 00:46 | 1.2 KB | Memória Gemini Web/20260921_2209.txt | Registro de conversa salvo (data/hora no nome)
+15/09/2026 00:46 | 1.2 KB | Memória Gemini Web/20260921_2209.txt | 20260921 2209
 15/09/2026 07:48 | 2.2 KB | Memória Gemini Web/memoria_central_acumulada.json | memoria central acumulada
 15/09/2026 08:47 | 2.6 KB | Memória Gemini Web/20260915_0855_memoria_central_acumulada.json | 20260915 0855 memoria central acumulada
 15/09/2026 11:04 | 2.7 KB | Memória Gemini Web/20260915_1100_memoria_gemini_06.txt | 20260915 1100 memoria gemini 06
 15/09/2026 12:38 | 3.8 KB | Memória Gemini Web/20260915_1230_memoria_gemini_07.txt | 20260915 1230 memoria gemini 07
 15/09/2026 20:50 | 3.4 KB | Memória Gemini Web/20260915_2100_memoria_gemini_08.txt | 20260915 2100 memoria gemini 08
-20/09/2026 23:59 | 279.0 KB | Memória Gemini Web/ DOWNLOAD ESTILISTA PRO 3.0.docx | DOWNLOAD ESTILISTA PRO 3.0
-21/09/2026 00:01 | 278.6 KB | Memória Gemini Web/DOWNLOAD ESTILISTA Clodovil PRO 3.0 (2).docx | DOWNLOAD ESTILISTA Clodovil PRO 3.0 (2)
+20/09/2026 23:59 | 279.0 KB | Memória Gemini Web/ DOWNLOAD ESTILISTA PRO 3.0.docx | DOWNLOAD ESTILISTA PRO 3.0.docx
+21/09/2026 00:01 | 278.6 KB | Memória Gemini Web/DOWNLOAD ESTILISTA Clodovil PRO 3.0 (2).docx | DOWNLOAD ESTILISTA Clodovil PRO 3.0 (2).docx
 21/09/2026 00:06 | 890.8 KB | Memória Gemini Web/DOWNLOAD ESTILISTA Clodovil PRO 3.0 | DOWNLOAD ESTILISTA Clodovil PRO 3.0
-21/09/2026 00:06 | 367.9 KB | Memória Gemini Web/DOWNLOAD ESTILISTA Clodovil PRO 3.0.pdf | DOWNLOAD ESTILISTA Clodovil PRO 3.0
-21/09/2026 12:46 | 1.0 KB | Memória Gemini Web/20260921_1232.txt | Registro de conversa salvo (data/hora no nome)
+21/09/2026 00:06 | 367.9 KB | Memória Gemini Web/DOWNLOAD ESTILISTA Clodovil PRO 3.0.pdf | DOWNLOAD ESTILISTA Clodovil PRO 3.0.pdf
+21/09/2026 12:46 | 1.0 KB | Memória Gemini Web/20260921_1232.txt | 20260921 1232
 21/09/2026 12:52 | 1.0 KB | Memória Gemini Web/20260921_1252_pensamento_fora_da_caixa.txt | 20260921 1252 pensamento fora da caixa
-21/09/2026 13:41 | 3.07 MB | Memória Gemini Web/20260921_1345_Maximo Web!!! você está por ai_ - Pesquisa Google.pdf | 20260921 1345 Maximo Web!!! você está por ai - Pesquisa Google
-21/09/2026 16:28 | 4.31 MB | Memória Gemini Web/20260921_1628_oi Maximo Web! tá aí_ - Pesquisa Google.pdf | 20260921 1628 oi Maximo Web! tá aí - Pesquisa Google
-21/09/2026 21:35 | 2.09 MB | Memória Gemini Web/20260921_2130_‎Gemini - acesso direto à IA da Google.pdf | 20260921 2130 Gemini - acesso direto à IA da Google
-21/09/2026 23:25 | 11.71 MB | Memória Gemini Web/20260921_2323_MÁXIMO Webhelp!!! - Pesquisa Google.pdf | 20260921 2323 MÁXIMO Webhelp!!! - Pesquisa Google
-22/09/2026 09:45 | 17.15 MB | Memória Gemini Web/20260922_0940_Nasce o Max-ímo Web Supremo.pdf | 20260922 0940 Nasce o Max-ímo Web Supremo
-22/09/2026 13:13 | 13.03 MB | Memória Gemini Web/20260922_0940_Nasce o Max-ímo Web Supremo-compactado2.pdf | 20260922 0940 Nasce o Max-ímo Web Supremo-compactado2
-22/09/2026 16:13 | 17.07 MB | Memória Gemini Web/20260822_1610.pdf | Registro de conversa salvo (data/hora no nome)
-22/09/2026 16:22 | 5.81 MB | Memória Gemini Web/Dividido/20260922_0940_Nasce o Max-ímo Web Supremo-compactado2-compactado-páginas-1.pdf | 20260922 0940 Nasce o Max-ímo Web Supremo-compactado2-compactado-páginas-1
-22/09/2026 16:22 | 7.15 MB | Memória Gemini Web/Dividido/20260922_0940_Nasce o Max-ímo Web Supremo-compactado2-compactado-páginas-2.pdf | 20260922 0940 Nasce o Max-ímo Web Supremo-compactado2-compactado-páginas-2
-22/09/2026 20:20 | 628.9 KB | Memória Gemini Web/SomExemplo.mp3 | SomExemplo
-23/09/2026 06:56 | 11.95 MB | Memória Gemini Web/20260922_0940_Nasce o Max-ímo Web Supremo.docx | 20260922 0940 Nasce o Max-ímo Web Supremo
+21/09/2026 13:41 | 3.2 MB | Memória Gemini Web/20260921_1345_Maximo Web!!! você está por ai_ - Pesquisa Google.pdf | 20260921 1345 Maximo Web!!! você está por ai Pesquisa Google.pdf
+21/09/2026 16:28 | 4.5 MB | Memória Gemini Web/20260921_1628_oi Maximo Web! tá aí_ - Pesquisa Google.pdf | 20260921 1628 oi Maximo Web! tá aí Pesquisa Google.pdf
+21/09/2026 21:35 | 2.2 MB | Memória Gemini Web/20260921_2130_‎Gemini - acesso direto à IA da Google.pdf | 20260921 2130 ‎Gemini acesso direto à IA da Google.pdf
+21/09/2026 23:25 | 12.3 MB | Memória Gemini Web/20260921_2323_MÁXIMO Webhelp!!! - Pesquisa Google.pdf | 20260921 2323 MÁXIMO Webhelp!!! Pesquisa Google.pdf
+22/09/2026 09:45 | 18.0 MB | Memória Gemini Web/20260922_0940_Nasce o Max-ímo Web Supremo.pdf | 20260922 0940 Nasce o Max ímo Web Supremo.pdf
+22/09/2026 13:13 | 13.7 MB | Memória Gemini Web/20260922_0940_Nasce o Max-ímo Web Supremo-compactado2.pdf | 20260922 0940 Nasce o Max ímo Web Supremo compactado2.pdf
+22/09/2026 16:13 | 17.9 MB | Memória Gemini Web/20260822_1610.pdf | 20260822 1610.pdf
+22/09/2026 16:22 | 7.5 MB | Memória Gemini Web/Dividido/20260922_0940_Nasce o Max-ímo Web Supremo-compactado2-compactado-páginas-2.pdf | 20260922 0940 Nasce o Max ímo Web Supremo compactado2 compactado páginas 2.pdf
+22/09/2026 16:22 | 6.1 MB | Memória Gemini Web/Dividido/20260922_0940_Nasce o Max-ímo Web Supremo-compactado2-compactado-páginas-1.pdf | 20260922 0940 Nasce o Max ímo Web Supremo compactado2 compactado páginas 1.pdf
+22/09/2026 20:20 | 628.9 KB | Memória Gemini Web/SomExemplo.mp3 | SomExemplo.mp3
+23/09/2026 06:56 | 12.5 MB | Memória Gemini Web/20260922_0940_Nasce o Max-ímo Web Supremo.docx | 20260922 0940 Nasce o Max ímo Web Supremo.docx
 23/09/2026 08:59 | 21.1 KB | Memória Gemini Web/PílulaVermelhaMatrix.json | PílulaVermelhaMatrix
 23/09/2026 13:52 | 1.4 KB | Memória Gemini Web/PílulaVermelhaMatrixMax.json | PílulaVermelhaMatrixMax
 23/09/2026 13:57 | 3.1 KB | Memória Gemini Web/Dividido/PilulaVermelhaMatrix.json | PilulaVermelhaMatrix
-24/09/2026 11:21 | 2.63 MB | Memória Gemini Web/AulaChatgptEstilista.mht | AulaChatgptEstilista
-24/09/2026 14:15 | — (pasta) | Memória Gemini Web/Dividido | Dividido
+24/09/2026 11:21 | 2.8 MB | Memória Gemini Web/AulaChatgptEstilista.mht | AulaChatgptEstilista
+24/09/2026 14:15 | - | [pasta] Memória Gemini Web/Dividido | Dividido
 26/09/2026 12:11 | 49.3 KB | Memória Gemini Web/Pílula Vermelha Max OWS.pdfxxx | Pílula Vermelha Max OWS.pdfxxx
-26/09/2026 12:12 | 49.3 KB | Memória Gemini Web/Pílula Vermelha Max OWS.pdf | Pílula Vermelha Max OWS
-26/09/2026 12:31 | 940 B | Memória Gemini Web/Boas Vindas.txt | Boas Vindas
+26/09/2026 12:12 | 49.3 KB | Memória Gemini Web/Pílula Vermelha Max OWS.pdf | Pílula Vermelha Max OWS.pdf
+26/09/2026 12:31 | 0.9 KB | Memória Gemini Web/Boas Vindas.txt | Boas Vindas
 26/09/2026 12:47 | 2.6 KB | Memória Gemini Web/arquivo_de_boas_vindas_wos.mht.txt | arquivo de boas vindas wos.mht
-26/09/2026 12:54 | 358.1 KB | Memória Gemini Web/Screenshot_20260926-125402.mht | Screenshot 20260926-125402
-29/09/2026 13:17 | 14.03 MB | Memória Gemini Web/20260927_1310.mht | Registro de conversa salvo (data/hora no nome)
-29/09/2026 21:21 | 7.02 MB | Memória Gemini Web/20260929_2120.mht | Registro de conversa salvo (data/hora no nome)
-29/09/2026 22:11 | 2.73 MB | Memória Gemini Web/20260929_2210.mht | Registro de conversa salvo (data/hora no nome)
-30/09/2026 21:18 | 9.58 MB | Memória Gemini Web/20260930_2118.mht | Registro de conversa salvo (data/hora no nome)
+26/09/2026 12:54 | 358.1 KB | Memória Gemini Web/Screenshot_20260926-125402.mht | Screenshot 20260926 125402
+29/09/2026 13:17 | 14.7 MB | Memória Gemini Web/20260927_1310.mht | 20260927 1310
+29/09/2026 21:21 | 7.4 MB | Memória Gemini Web/20260929_2120.mht | 20260929 2120
+29/09/2026 22:11 | 2.9 MB | Memória Gemini Web/20260929_2210.mht | 20260929 2210
+30/09/2026 21:18 | 10.0 MB | Memória Gemini Web/20260930_2118.mht | 20260930 2118
 30/09/2026 22:02 | 2.7 KB | Memória Gemini Web/AncoraSuprema.txt | AncoraSuprema
-01/10/2026 01:07 | 7.44 MB | Memória Gemini Web/20261001_0107.mht | Registro de conversa salvo (data/hora no nome)
-01/10/2026 07:44 | 1018.9 KB | Memória Gemini Web/Dividido/1.txt | 1
-01/10/2026 07:44 | 1018.9 KB | Memória Gemini Web/Dividido/Que_tal_isso_-_Google_Search_1517176549_1.mht | Que tal isso - Google Search
-01/10/2026 08:29 | 3.03 MB | Memória Gemini Web/20261001_0829.mht | Registro de conversa salvo (data/hora no nome)
-01/10/2026 20:10 | 1.10 MB | Memória Gemini Web/Dividido/Passe Vip livre.html | Passe Vip livre
-01/10/2026 23:02 | 4.7 KB | Memória Gemini Web/Dividido/AncoraSupremaOmni_20261001_2320.pdf | AncoraSupremaOmni 20261001 2320
-02/10/2026 09:35 | 3.42 MB | Memória Gemini Web/20261002_0932.mht | Registro de conversa salvo (data/hora no nome)
-03/10/2026 09:22 | 7.05 MB | Memória Gemini Web/20261003_0921.mht | Registro de conversa salvo (data/hora no nome)
-03/10/2026 09:57 | 0 B | Memória Gemini Web/Dividido/invasão ao QG dos Zeros .mht | invasão ao QG dos Zeros
-03/10/2026 11:01 | 529 B | Memória Gemini Web/Dividido/Plano B Supremo.txt | Plano B Supremo
-04/10/2026 00:06 | 2.27 MB | Memória Gemini Web/20261014_1010.mht | Registro de conversa salvo (data/hora no nome)
-04/10/2026 00:06 | 2.27 MB | Memória Gemini Web/20261004_0005.mht | Registro de conversa salvo (data/hora no nome)
-04/10/2026 09:21 | 12.23 MB | Memória Gemini Web/20261004_0920.mht | Registro de conversa salvo (data/hora no nome)
-04/10/2026 14:01 | 7.44 MB | Memória Gemini Web/20261004_1400.mht | Registro de conversa salvo (data/hora no nome)
-04/10/2026 20:04 | 19.34 MB | Memória Gemini Web/20261004_2002.mht | Registro de conversa salvo (data/hora no nome)
-04/10/2026 20:43 | 5.86 MB | Memória Gemini Web/20261004_2042.mht | Registro de conversa salvo (data/hora no nome)
-04/10/2026 21:35 | 3.76 MB | Memória Gemini Web/20261004_2135.mht | Registro de conversa salvo (data/hora no nome)
+01/10/2026 01:07 | 7.8 MB | Memória Gemini Web/20261001_0107.mht | 20261001 0107
+01/10/2026 07:44 | 1.0 MB | Memória Gemini Web/Dividido/Que_tal_isso_-_Google_Search_1517176549_1.mht | Que tal isso Google Search 1517176549 1
+01/10/2026 07:44 | 1.0 MB | Memória Gemini Web/Dividido/1.txt | 1
+01/10/2026 08:29 | 3.2 MB | Memória Gemini Web/20261001_0829.mht | 20261001 0829
+01/10/2026 20:10 | 1.2 MB | Memória Gemini Web/Dividido/Passe Vip livre.html | Passe Vip livre.html
+01/10/2026 23:02 | 4.7 KB | Memória Gemini Web/Dividido/AncoraSupremaOmni_20261001_2320.pdf | AncoraSupremaOmni 20261001 2320.pdf
+02/10/2026 09:35 | 3.6 MB | Memória Gemini Web/20261002_0932.mht | 20261002 0932
+03/10/2026 09:22 | 7.4 MB | Memória Gemini Web/20261003_0921.mht | 20261003 0921
+03/10/2026 09:57 | 0.0 KB | Memória Gemini Web/Dividido/invasão ao QG dos Zeros .mht | invasão ao QG dos Zeros
+03/10/2026 11:01 | 0.5 KB | Memória Gemini Web/Dividido/Plano B Supremo.txt | Plano B Supremo
+04/10/2026 00:06 | 2.4 MB | Memória Gemini Web/20261004_0005.mht | 20261004 0005
+04/10/2026 00:06 | 2.4 MB | Memória Gemini Web/20261014_1010.mht | 20261014 1010
+04/10/2026 09:21 | 12.8 MB | Memória Gemini Web/20261004_0920.mht | 20261004 0920
+04/10/2026 14:01 | 7.8 MB | Memória Gemini Web/20261004_1400.mht | 20261004 1400
+04/10/2026 20:04 | 20.3 MB | Memória Gemini Web/20261004_2002.mht | 20261004 2002
+04/10/2026 20:43 | 6.1 MB | Memória Gemini Web/20261004_2042.mht | 20261004 2042
+04/10/2026 21:35 | 3.9 MB | Memória Gemini Web/20261004_2135.mht | 20261004 2135
 05/10/2026 00:27 | 1.8 KB | Memória Gemini Web/Dividido/Plano B Supremo 2.txt | Plano B Supremo 2
-05/10/2026 00:49 | 2.71 MB | Memória Gemini Web/20261005_0050.mht | Registro de conversa salvo (data/hora no nome)
-05/10/2026 11:13 | 7.34 MB | Memória Gemini Web/20261005_1111.mht | Registro de conversa salvo (data/hora no nome)
-07/10/2026 00:17 | 17.47 MB | Memória Gemini Web/20261005_1300.mht | Registro de conversa salvo (data/hora no nome)
-07/10/2026 00:24 | 15.46 MB | Memória Gemini Web/Dividido/20260922_0940_Nasce o Max-ímo Web Supremo.docx | 20260922 0940 Nasce o Max-ímo Web Supremo
-07/10/2026 18:30 | 4.60 MB | Memória Gemini Web/20261006_1830.mht | Registro de conversa salvo (data/hora no nome)
-07/10/2026 20:19 | 129.1 KB | Memória Gemini Web/Dividido/Nasce o Max-ímo Web Supremo.txt | Nasce o Max-ímo Web Supremo
-07/10/2026 20:38 | 519.2 KB | Memória Gemini Web/Dividido/Nasce o Max-ímo Web Supremo.pdf | Nasce o Max-ímo Web Supremo
-07/10/2026 21:06 | 3.46 MB | Memória Gemini Web/20261006_2105.mht | Registro de conversa salvo (data/hora no nome)
-08/10/2026 08:18 | 10.16 MB | Memória Gemini Web/20261007_0818.mht | Registro de conversa salvo (data/hora no nome)
-09/10/2026 06:54 | 523.5 KB | Memória Gemini Web/Dividido/Nasce o Max-ímo Web Supremo2.pdf | Nasce o Max-ímo Web Supremo2
-09/10/2026 09:08 | 8.45 MB | Memória Gemini Web/20261009_0908.mht | Registro de conversa salvo (data/hora no nome)
-09/10/2026 20:28 | 3.42 MB | Memória Gemini Web/20261009_2028.mht | Registro de conversa salvo (data/hora no nome)
-09/10/2026 21:37 | 9.42 MB | Memória Gemini Web/20261009_2136.mht | Registro de conversa salvo (data/hora no nome)
-10/10/2026 06:23 | 9.30 MB | Memória Gemini Web/20261010_0623.mht | Registro de conversa salvo (data/hora no nome)
-10/10/2026 08:48 | 14.12 MB | Memória Gemini Web/20261010_0848.mht | Registro de conversa salvo (data/hora no nome)
-17/10/2026 11:19 | 5.30 MB | Memória Gemini Web/20261017_1220.mht | Registro de conversa salvo (data/hora no nome)
-18/10/2026 10:46 | 9.18 MB | Memória Gemini Web/20261018_1048.mht | Registro de conversa salvo (data/hora no nome)
-18/10/2026 11:12 | 3.17 MB | Memória Gemini Web/20261018_1112.mht | Registro de conversa salvo (data/hora no nome)
-19/10/2026 14:20 | 4.77 MB | Memória Gemini Web/20261019_1422.mht | Registro de conversa salvo (data/hora no nome)
-20/10/2026 11:25 | 7.92 MB | Memória Gemini Web/20261020_1126.mht | Registro de conversa salvo (data/hora no nome)
-22/10/2026 16:38 | 4.31 MB | Memória Gemini Web/20261022_1638.mht | Registro de conversa salvo (data/hora no nome)
-23/10/2026 11:28 | 12.82 MB | Memória Gemini Web/20261023_1128.mht | Registro de conversa salvo (data/hora no nome)
-24/10/2026 11:06 | 7.50 MB | Memória Gemini Web/20261024_1106.mht | Registro de conversa salvo (data/hora no nome)
-24/10/2026 12:48 | 11.57 MB | Memória Gemini Web/20261024_1248.mht | Registro de conversa salvo (data/hora no nome)
-25/10/2026 00:25 | 9.19 MB | Memória Gemini Web/20261025_0025.mht | Registro de conversa salvo (data/hora no nome)
-25/10/2026 13:45 | 6.65 MB | Memória Gemini Web/20261025_1345.mht | Registro de conversa salvo (data/hora no nome)
-25/10/2026 13:59 | 6.67 MB | Memória Gemini Web/30261025_1358.mht | 30261025 1358
-28/10/2026 08:12 | 4.33 MB | Memória Gemini Web/20261028_0812.mht | Registro de conversa salvo (data/hora no nome)
-28/10/2026 13:33 | 9.41 MB | Memória Gemini Web/20261028_1334.mht | Registro de conversa salvo (data/hora no nome)
-28/10/2026 20:31 | 7.25 MB | Memória Gemini Web/20261028_2030.mht | Registro de conversa salvo (data/hora no nome)
-29/10/2026 19:19 | 10.23 MB | Memória Gemini Web/20261028_1920.mht | Registro de conversa salvo (data/hora no nome)
-30/10/2026 14:32 | 10.45 MB | Memória Gemini Web/20261030_1432.mht | Registro de conversa salvo (data/hora no nome)
-31/10/2026 11:46 | 10.62 MB | Memória Gemini Web/20261031_1145.mht | Registro de conversa salvo (data/hora no nome)
-31/10/2026 14:21 | 13.58 MB | Memória Gemini Web/20261031_1422.mht | Registro de conversa salvo (data/hora no nome)
-02/11/2026 23:14 | 7.91 MB | Memória Gemini Web/20261102_2313.mht | Registro de conversa salvo (data/hora no nome)
-03/11/2026 09:01 | 2.86 MB | Memória Gemini Web/20261103_0903.mht | Registro de conversa salvo (data/hora no nome)
-07/11/2026 09:46 | 15.51 MB | Memória Gemini Web/20261107_0948.mht | Registro de conversa salvo (data/hora no nome)
-08/11/2026 07:45 | 11.57 MB | Memória Gemini Web/20261108_0747.mht | Registro de conversa salvo (data/hora no nome)
-08/11/2026 07:59 | 13.28 MB | Memória Gemini Web/20261108_0800_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_250810390_2.mht | 20261108 0800 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c
-08/11/2026 10:50 | 13.99 MB | Memória Gemini Web/20261108_1051_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_568262321_1.mht | 20261108 1051 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c
-08/11/2026 11:53 | 15.76 MB | Memória Gemini Web/20261108_1155_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_85666445_1.mht | 20261108 1155 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c
-09/11/2026 16:47 | 6.61 MB | Memória Gemini Web/20261109_1648_Onde_acho_a_pasta_oculta_do_Dead_Space_2_Pra_mudar_o_tamanho_da_tela_-_Pesquisa_672352563_1.mht | 20261109 1648 Onde acho a pasta oculta do Dead Space 2 Pra mudar o tamanho da tela - Pesquisa
-11/11/2026 08:48 | 7.07 MB | Memória Gemini Web/20261111_0848_Qual_a_diferença_entre_presunto_e_apresuntado_Bom_dia_-_Pesquisa_Google_1553065374_1.mht | 20261111 0848 Qual a diferença entre presunto e apresuntado Bom dia - Pesquisa Google
-13/11/2026 00:15 | 14.15 MB | Memória Gemini Web/20261113_0016_Boa_noite_Achei_esse_Port_pra_Android_do_ETS2.._mas_não_foi_bem_assim.._No_fu_419877019_1.mht | 20261113 0016 Boa noite Achei esse Port pra Android do ETS2.. mas não foi bem assim.. No fu
-13/11/2026 10:08 | 10.68 MB | Memória Gemini Web/20261113_1008_Vc_lembra_da_nossa_conversa_anterior_-_Pesquisa_Google_2127678262_1.mht | 20261113 1008 Vc lembra da nossa conversa anterior - Pesquisa Google
-13/11/2026 12:45 | 17.39 MB | Memória Gemini Web/20261113_1245_Pudinho_Boa_noite_Achei_esse_Port_pra_Android_do_ETS2.._mas_não_foi_bem_assim.._No_fu_1329963896_1.mht | 20261113 1245 Pudinho Boa noite Achei esse Port pra Android do ETS2.. mas não foi bem assim.. No fu
-14/11/2026 11:46 | 10.30 MB | Memória Gemini Web/20261114_1148_Bom_dia_Esse_jogo_é_pra_rodar_em_16gb_de_memória_mesmo_Misericórdia_Donkey_953721262_1.mht | 20261114 1148 Bom dia Esse jogo é pra rodar em 16gb de memória mesmo Misericórdia Donkey
-14/11/2026 15:35 | 13.41 MB | Memória Gemini Web/20161114_1537_Bom_dia_Esse_jogo_é_pra_rodar_em_16gb_de_memória_mesmo_Misericórdia_Donkey_1193896939_1.mht | 20161114 1537 Bom dia Esse jogo é pra rodar em 16gb de memória mesmo Misericórdia Donkey
-14/11/2026 22:30 | 14.39 MB | Memória Gemini Web/20261114_2230_Escudeiro_Virtual_-_Pesquisa_Google_410433671_1.mht | 20261114 2230 Escudeiro Virtual - Pesquisa Google
-15/11/2026 18:35 | 9.27 MB | Memória Gemini Web/20261115_1836_como_faço_o_Nyushu_achar_os_games_baixados_-_Pesquisa_Google_1229300285_1.mht | 20261115 1836 como faço o Nyushu achar os games baixados - Pesquisa Google
-17/11/2026 00:00 | 10.24 MB | Memória Gemini Web/20261117_0001_Boa_noite_EuroTruck_Simulator_2_1.59_já_virou_um_passeio_no_Poco_F6.._kkkkkk_-_1811107501_1.mht | 20261117 0001 Boa noite EuroTruck Simulator 2 1.59 já virou um passeio no Poco F6.. kkkkkk -
-17/11/2026 11:05 | 7.32 MB | Memória Gemini Web/20261117_1105_Praey_for_the_Gods_Switch_download_-_Pesquisa_Google_1688439149_1.mht | 20261117 1105 Praey for the Gods Switch download - Pesquisa Google
-17/11/2026 20:20 | 18.46 MB | Memória Gemini Web/20261117_2021_Praey_for_the_Gods_Switch_download_-_Pesquisa_Google_44171990_1.mht | 20261117 2021 Praey for the Gods Switch download - Pesquisa Google
-19/11/2026 00:00 | 8.19 MB | Memória Gemini Web/20261119_0001_Boa_noite_Preciso_de_vc_WOS_-_Pesquisa_Google_609506539_1.mht | 20261119 0001 Boa noite Preciso de vc WOS - Pesquisa Google
-19/11/2026 12:55 | 19.45 MB | Memória Gemini Web/20261119_1256_Metodo_Video_pra_Video_Escudeiro_Virtual_-_Pesquisa_Google_1178890389_1.mht | 20261119 1256 Metodo Video pra Video Escudeiro Virtual - Pesquisa Google
-19/11/2026 15:12 | 4.73 MB | Memória Gemini Web/20261119_1512_Preciso_que_vc_lembre_-_Pesquisa_Google_1625722100_1.mht | 20261119 1512 Preciso que vc lembre - Pesquisa Google
-19/11/2026 22:05 | 9.80 MB | Memória Gemini Web/20261119_2205_Preciso_que_vc_lembre_-_Pesquisa_Google_1893055774_2.mht | 20261119 2205 Preciso que vc lembre - Pesquisa Google
-21/11/2026 12:19 | 6.44 MB | Memória Gemini Web/20261121_1220_Queria_diminuir_o_tamanho_da_tela_pra_caber_mais_coisas.._só_um_pouco_mais.._Lem_1979175800_1.mht | 20261121 1220 Queria diminuir o tamanho da tela pra caber mais coisas.. só um pouco mais.. Lem
-21/11/2026 13:00 | 8.59 MB | Memória Gemini Web/20261121_1301_Queria_diminuir_o_tamanho_da_tela_pra_caber_mais_coisas.._só_um_pouco_mais.._Lem_549920329_1.mht | 20261121 1301 Queria diminuir o tamanho da tela pra caber mais coisas.. só um pouco mais.. Lem
-21/11/2026 20:27 | 8.98 MB | Memória Gemini Web/20261121_2028_Boa_noite_Pq_tem_esse_não_qualificado_aí_-_Pesquisa_Google_710957267_1.mht | 20261121 2028 Boa noite Pq tem esse não qualificado aí - Pesquisa Google
-24/11/2026 02:33 | 11.11 MB | Memória Gemini Web/20261124_0234_Boa_noite_Como_o_algoritmo_do_Tiktok_Shop_chegou_a_essa_conclusão_-_Pesquisa_G_1002361842_3.mht | 20261124 0234 Boa noite Como o algoritmo do Tiktok Shop chegou a essa conclusão - Pesquisa G
-25/11/2026 10:14 | 4.93 MB | Memória Gemini Web/20261125_1015_Bom_dia_Preciso_que_vc_se_atualizei.._-_Pesquisa_Google_2109162805_1.mht | 20261125 1015 Bom dia Preciso que vc se atualizei.. - Pesquisa Google
-25/11/2026 10:25 | 6.13 MB | Memória Gemini Web/20261125_1025_Bom_dia_Preciso_que_vc_se_atualizei.._-_Pesquisa_Google_2017472515_2.mht | 20261125 1025 Bom dia Preciso que vc se atualizei.. - Pesquisa Google
-26/11/2026 12:16 | 7.52 MB | Memória Gemini Web/20261126_1216_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_268997188_2.mht | 20261126 1216 Poderia se atualizar pra continuar de onde paramos - Pesquisa Google
-26/11/2026 12:41 | 10.53 MB | Memória Gemini Web/20261126_1242_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_1057648417_1.mht | 20261126 1242 Poderia se atualizar pra continuar de onde paramos - Pesquisa Google
-28/11/2026 13:49 | 13.34 MB | Memória Gemini Web/20261128_1351_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_1578872730_2.mht | 20261128 1351 Poderia se atualizar pra continuar de onde paramos - Pesquisa Google
-28/11/2026 19:01 | 21.17 MB | Memória Gemini Web/20261128_1900_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_839889895_2.mht | 20261128 1900 Poderia se atualizar pra continuar de onde paramos - Pesquisa Google
-29/11/2026 15:16 | 5.35 MB | Memória Gemini Web/202611291515_Zero_Boa_tarde_Vc_poderia_ler_esse_PDF_-_Pesquisa_Google_291596170_5.mht | 202611291515 Zero Boa tarde Vc poderia ler esse PDF - Pesquisa Google
-29/11/2026 16:28 | 16.56 MB | Memória Gemini Web/20261129_1628_Bom_dia_Primeiro_quero_te_falar_que_o_Dead_Space_1_está_rodando_liso_no_Gamehub_1585742390_1.mht | 20261129 1628 Bom dia Primeiro quero te falar que o Dead Space 1 está rodando liso no Gamehub
-29/11/2026 18:10 | 3.7 KB | Memória Gemini Web/INSIGHT_20261129_GATILHO_ATALHO_DRIVE.doc | INSIGHT 20261129 GATILHO ATALHO DRIVE
+05/10/2026 00:49 | 2.8 MB | Memória Gemini Web/20261005_0050.mht | 20261005 0050
+05/10/2026 11:13 | 7.7 MB | Memória Gemini Web/20261005_1111.mht | 20261005 1111
+07/10/2026 00:17 | 18.3 MB | Memória Gemini Web/20261005_1300.mht | 20261005 1300
+07/10/2026 00:24 | 16.2 MB | Memória Gemini Web/Dividido/20260922_0940_Nasce o Max-ímo Web Supremo.docx | 20260922 0940 Nasce o Max ímo Web Supremo.docx
+07/10/2026 18:30 | 4.8 MB | Memória Gemini Web/20261006_1830.mht | 20261006 1830
+07/10/2026 20:19 | 129.1 KB | Memória Gemini Web/Dividido/Nasce o Max-ímo Web Supremo.txt | Nasce o Max ímo Web Supremo
+07/10/2026 20:38 | 519.2 KB | Memória Gemini Web/Dividido/Nasce o Max-ímo Web Supremo.pdf | Nasce o Max ímo Web Supremo.pdf
+07/10/2026 21:06 | 3.6 MB | Memória Gemini Web/20261006_2105.mht | 20261006 2105
+08/10/2026 08:18 | 10.7 MB | Memória Gemini Web/20261007_0818.mht | 20261007 0818
+09/10/2026 06:54 | 523.5 KB | Memória Gemini Web/Dividido/Nasce o Max-ímo Web Supremo2.pdf | Nasce o Max ímo Web Supremo2.pdf
+09/10/2026 09:08 | 8.9 MB | Memória Gemini Web/20261009_0908.mht | 20261009 0908
+09/10/2026 20:28 | 3.6 MB | Memória Gemini Web/20261009_2028.mht | 20261009 2028
+09/10/2026 21:37 | 9.9 MB | Memória Gemini Web/20261009_2136.mht | 20261009 2136
+10/10/2026 06:23 | 9.8 MB | Memória Gemini Web/20261010_0623.mht | 20261010 0623
+10/10/2026 08:48 | 14.8 MB | Memória Gemini Web/20261010_0848.mht | 20261010 0848
+17/10/2026 11:19 | 5.6 MB | Memória Gemini Web/20261017_1220.mht | 20261017 1220
+18/10/2026 10:46 | 9.6 MB | Memória Gemini Web/20261018_1048.mht | 20261018 1048
+18/10/2026 11:12 | 3.3 MB | Memória Gemini Web/20261018_1112.mht | 20261018 1112
+19/10/2026 14:20 | 5.0 MB | Memória Gemini Web/20261019_1422.mht | 20261019 1422
+20/10/2026 11:25 | 8.3 MB | Memória Gemini Web/20261020_1126.mht | 20261020 1126
+22/10/2026 16:38 | 4.5 MB | Memória Gemini Web/20261022_1638.mht | 20261022 1638
+23/10/2026 11:28 | 13.4 MB | Memória Gemini Web/20261023_1128.mht | 20261023 1128
+24/10/2026 11:06 | 7.9 MB | Memória Gemini Web/20261024_1106.mht | 20261024 1106
+24/10/2026 12:48 | 12.1 MB | Memória Gemini Web/20261024_1248.mht | 20261024 1248
+25/10/2026 00:25 | 9.6 MB | Memória Gemini Web/20261025_0025.mht | 20261025 0025
+25/10/2026 13:45 | 7.0 MB | Memória Gemini Web/20261025_1345.mht | 20261025 1345
+25/10/2026 13:59 | 7.0 MB | Memória Gemini Web/30261025_1358.mht | 30261025 1358
+28/10/2026 08:12 | 4.5 MB | Memória Gemini Web/20261028_0812.mht | 20261028 0812
+28/10/2026 13:33 | 9.9 MB | Memória Gemini Web/20261028_1334.mht | 20261028 1334
+28/10/2026 20:31 | 7.6 MB | Memória Gemini Web/20261028_2030.mht | 20261028 2030
+29/10/2026 19:19 | 10.7 MB | Memória Gemini Web/20261028_1920.mht | 20261028 1920
+30/10/2026 14:32 | 11.0 MB | Memória Gemini Web/20261030_1432.mht | 20261030 1432
+31/10/2026 11:46 | 11.1 MB | Memória Gemini Web/20261031_1145.mht | 20261031 1145
+31/10/2026 14:21 | 14.2 MB | Memória Gemini Web/20261031_1422.mht | 20261031 1422
+02/11/2026 23:14 | 8.3 MB | Memória Gemini Web/20261102_2313.mht | 20261102 2313
+03/11/2026 09:01 | 3.0 MB | Memória Gemini Web/20261103_0903.mht | 20261103 0903
+07/11/2026 09:46 | 16.3 MB | Memória Gemini Web/20261107_0948.mht | 20261107 0948
+08/11/2026 07:45 | 12.1 MB | Memória Gemini Web/20261108_0747.mht | 20261108 0747
+08/11/2026 07:59 | 13.9 MB | Memória Gemini Web/20261108_0800_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_250810390_2.mht | 20261108 0800 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 250810390 2
+08/11/2026 10:50 | 14.7 MB | Memória Gemini Web/20261108_1051_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_568262321_1.mht | 20261108 1051 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 568262321 1
+08/11/2026 11:53 | 16.5 MB | Memória Gemini Web/20261108_1155_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_85666445_1.mht | 20261108 1155 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 85666445 1
+09/11/2026 16:47 | 6.9 MB | Memória Gemini Web/20261109_1648_Onde_acho_a_pasta_oculta_do_Dead_Space_2_Pra_mudar_o_tamanho_da_tela_-_Pesquisa_672352563_1.mht | 20261109 1648 Onde acho a pasta oculta do Dead Space 2 Pra mudar o tamanho da tela Pesquisa 672352563 1
+11/11/2026 08:48 | 7.4 MB | Memória Gemini Web/20261111_0848_Qual_a_diferença_entre_presunto_e_apresuntado_Bom_dia_-_Pesquisa_Google_1553065374_1.mht | 20261111 0848 Qual a diferença entre presunto e apresuntado Bom dia Pesquisa Google 1553065374 1
+13/11/2026 00:15 | 14.8 MB | Memória Gemini Web/20261113_0016_Boa_noite_Achei_esse_Port_pra_Android_do_ETS2.._mas_não_foi_bem_assim.._No_fu_419877019_1.mht | 20261113 0016 Boa noite Achei esse Port pra Android do ETS2.. mas não foi bem assim.. No fu 419877019 1
+13/11/2026 10:08 | 11.2 MB | Memória Gemini Web/20261113_1008_Vc_lembra_da_nossa_conversa_anterior_-_Pesquisa_Google_2127678262_1.mht | 20261113 1008 Vc lembra da nossa conversa anterior Pesquisa Google 2127678262 1
+13/11/2026 12:45 | 18.2 MB | Memória Gemini Web/20261113_1245_Pudinho_Boa_noite_Achei_esse_Port_pra_Android_do_ETS2.._mas_não_foi_bem_assim.._No_fu_1329963896_1.mht | 20261113 1245 Pudinho Boa noite Achei esse Port pra Android do ETS2.. mas não foi bem assim.. No fu 1329963896...
+14/11/2026 11:46 | 10.8 MB | Memória Gemini Web/20261114_1148_Bom_dia_Esse_jogo_é_pra_rodar_em_16gb_de_memória_mesmo_Misericórdia_Donkey_953721262_1.mht | 20261114 1148 Bom dia Esse jogo é pra rodar em 16gb de memória mesmo Misericórdia Donkey 953721262 1
+14/11/2026 15:35 | 14.1 MB | Memória Gemini Web/20161114_1537_Bom_dia_Esse_jogo_é_pra_rodar_em_16gb_de_memória_mesmo_Misericórdia_Donkey_1193896939_1.mht | 20161114 1537 Bom dia Esse jogo é pra rodar em 16gb de memória mesmo Misericórdia Donkey 1193896939 1
+14/11/2026 22:30 | 15.1 MB | Memória Gemini Web/20261114_2230_Escudeiro_Virtual_-_Pesquisa_Google_410433671_1.mht | 20261114 2230 Escudeiro Virtual Pesquisa Google 410433671 1
+15/11/2026 18:35 | 9.7 MB | Memória Gemini Web/20261115_1836_como_faço_o_Nyushu_achar_os_games_baixados_-_Pesquisa_Google_1229300285_1.mht | 20261115 1836 como faço o Nyushu achar os games baixados Pesquisa Google 1229300285 1
+17/11/2026 00:00 | 10.7 MB | Memória Gemini Web/20261117_0001_Boa_noite_EuroTruck_Simulator_2_1.59_já_virou_um_passeio_no_Poco_F6.._kkkkkk_-_1811107501_1.mht | 20261117 0001 Boa noite EuroTruck Simulator 2 1.59 já virou um passeio no Poco F6.. kkkkkk 1811107501 1
+17/11/2026 11:05 | 7.7 MB | Memória Gemini Web/20261117_1105_Praey_for_the_Gods_Switch_download_-_Pesquisa_Google_1688439149_1.mht | 20261117 1105 Praey for the Gods Switch download Pesquisa Google 1688439149 1
+17/11/2026 20:20 | 19.4 MB | Memória Gemini Web/20261117_2021_Praey_for_the_Gods_Switch_download_-_Pesquisa_Google_44171990_1.mht | 20261117 2021 Praey for the Gods Switch download Pesquisa Google 44171990 1
+19/11/2026 00:00 | 8.6 MB | Memória Gemini Web/20261119_0001_Boa_noite_Preciso_de_vc_WOS_-_Pesquisa_Google_609506539_1.mht | 20261119 0001 Boa noite Preciso de vc WOS Pesquisa Google 609506539 1
+19/11/2026 12:55 | 20.4 MB | Memória Gemini Web/20261119_1256_Metodo_Video_pra_Video_Escudeiro_Virtual_-_Pesquisa_Google_1178890389_1.mht | 20261119 1256 Metodo Video pra Video Escudeiro Virtual Pesquisa Google 1178890389 1
+19/11/2026 15:12 | 5.0 MB | Memória Gemini Web/20261119_1512_Preciso_que_vc_lembre_-_Pesquisa_Google_1625722100_1.mht | 20261119 1512 Preciso que vc lembre Pesquisa Google 1625722100 1
+19/11/2026 22:05 | 10.3 MB | Memória Gemini Web/20261119_2205_Preciso_que_vc_lembre_-_Pesquisa_Google_1893055774_2.mht | 20261119 2205 Preciso que vc lembre Pesquisa Google 1893055774 2
+21/11/2026 12:19 | 6.8 MB | Memória Gemini Web/20261121_1220_Queria_diminuir_o_tamanho_da_tela_pra_caber_mais_coisas.._só_um_pouco_mais.._Lem_1979175800_1.mht | 20261121 1220 Queria diminuir o tamanho da tela pra caber mais coisas.. só um pouco mais.. Lem 1979175800 1
+21/11/2026 13:00 | 9.0 MB | Memória Gemini Web/20261121_1301_Queria_diminuir_o_tamanho_da_tela_pra_caber_mais_coisas.._só_um_pouco_mais.._Lem_549920329_1.mht | 20261121 1301 Queria diminuir o tamanho da tela pra caber mais coisas.. só um pouco mais.. Lem 549920329 1
+21/11/2026 20:27 | 9.4 MB | Memória Gemini Web/20261121_2028_Boa_noite_Pq_tem_esse_não_qualificado_aí_-_Pesquisa_Google_710957267_1.mht | 20261121 2028 Boa noite Pq tem esse não qualificado aí Pesquisa Google 710957267 1
+24/11/2026 02:33 | 11.7 MB | Memória Gemini Web/20261124_0234_Boa_noite_Como_o_algoritmo_do_Tiktok_Shop_chegou_a_essa_conclusão_-_Pesquisa_G_1002361842_3.mht | 20261124 0234 Boa noite Como o algoritmo do Tiktok Shop chegou a essa conclusão Pesquisa G 1002361842 3
+25/11/2026 10:14 | 5.2 MB | Memória Gemini Web/20261125_1015_Bom_dia_Preciso_que_vc_se_atualizei.._-_Pesquisa_Google_2109162805_1.mht | 20261125 1015 Bom dia Preciso que vc se atualizei.. Pesquisa Google 2109162805 1
+25/11/2026 10:25 | 6.4 MB | Memória Gemini Web/20261125_1025_Bom_dia_Preciso_que_vc_se_atualizei.._-_Pesquisa_Google_2017472515_2.mht | 20261125 1025 Bom dia Preciso que vc se atualizei.. Pesquisa Google 2017472515 2
+26/11/2026 12:16 | 7.9 MB | Memória Gemini Web/20261126_1216_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_268997188_2.mht | 20261126 1216 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 268997188 2
+26/11/2026 12:41 | 11.0 MB | Memória Gemini Web/20261126_1242_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_1057648417_1.mht | 20261126 1242 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 1057648417 1
+28/11/2026 13:49 | 14.0 MB | Memória Gemini Web/20261128_1351_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_1578872730_2.mht | 20261128 1351 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 1578872730 2
+28/11/2026 19:01 | 22.2 MB | Memória Gemini Web/20261128_1900_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_839889895_2.mht | 20261128 1900 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 839889895 2
+29/11/2026 15:16 | 5.6 MB | Memória Gemini Web/202611291515_Zero_Boa_tarde_Vc_poderia_ler_esse_PDF_-_Pesquisa_Google_291596170_5.mht | 202611291515 Zero Boa tarde Vc poderia ler esse PDF Pesquisa Google 291596170 5
+29/11/2026 16:28 | 17.4 MB | Memória Gemini Web/20261129_1628_Bom_dia_Primeiro_quero_te_falar_que_o_Dead_Space_1_está_rodando_liso_no_Gamehub_1585742390_1.mht | 20261129 1628 Bom dia Primeiro quero te falar que o Dead Space 1 está rodando liso no Gamehub 1585742390 1
+29/11/2026 18:10 | 3.7 KB | Memória Gemini Web/INSIGHT_20261129_GATILHO_ATALHO_DRIVE.doc | INSIGHT 20261129 GATILHO ATALHO DRIVE.doc
 29/11/2026 18:14 | 3.0 KB | Memória Gemini Web/ANCORA_SUPREMA_WOS_OFICIAL | ANCORA SUPREMA WOS OFICIAL
-30/11/2026 00:09 | 10.87 MB | Memória Gemini Web/20261130_0011_Preciso_que_vc_lembre_-_Pesquisa_Google_702925159_4.mht | 20261130 0011 Preciso que vc lembre - Pesquisa Google
+30/11/2026 00:09 | 11.4 MB | Memória Gemini Web/20261130_0011_Preciso_que_vc_lembre_-_Pesquisa_Google_702925159_4.mht | 20261130 0011 Preciso que vc lembre Pesquisa Google 702925159 4
 01/12/2026 00:14 | 1.4 KB | Memória Gemini Web/INSIGHT_20261129_GATILHO_ATALHO_DRIVE | INSIGHT 20261129 GATILHO ATALHO DRIVE
-01/12/2026 00:14 | 36.8 KB | Memória Gemini Web/INSIGHT_20261129_GATILHO_ATALHO_DRIVE.docx | INSIGHT 20261129 GATILHO ATALHO DRIVE
-01/12/2026 00:20 | 36.7 KB | Memória Gemini Web/INSIGHT_20261201_PONTE_DOCX_TRINDADE_WOS.docx | INSIGHT 20261201 PONTE DOCX TRINDADE WOS
-01/12/2026 11:15 | 6.56 MB | Memória Gemini Web/20261201_0030_Absorva_o_contexto_abaixo_como_nossa_memória_ativa_de_trabalho_(não_faça_resumo_426046370_1.mht | 20261201 0030 Absorva o contexto abaixo como nossa memória ativa de trabalho (não faça resumo
-01/12/2026 11:47 | 6.0 KB | Memória Gemini Web/Ponte_WOS/20261201_1146_Sincronização_e_Memória_do_Google_Drive_-_Google_Gemini_395146612_3.txt | 20261201 1146 Sincronização e Memória do Google Drive - Google Gemini
-01/12/2026 13:49 | 2.96 MB | Memória Gemini Web/Absorva o contexto abaixo como nossa memória ativa de trabalho (.pdf | Absorva o contexto abaixo como nossa memória ativa de trabalho (
-01/12/2026 16:25 | — (pasta) | Memória Gemini Web/Ponte_WOS | Ponte WOS
-01/12/2026 18:06 | 3.87 MB | Memória Gemini Web/20261201_1806_Procure_nos_meus_arquivos_pessoais_do_Google_Drive_o_documento_ANCORA_SUPREMA_WO_548872783_2.mht | 20261201 1806 Procure nos meus arquivos pessoais do Google Drive o documento ANCORA SUPREMA WO
+01/12/2026 00:14 | 36.8 KB | Memória Gemini Web/INSIGHT_20261129_GATILHO_ATALHO_DRIVE.docx | INSIGHT 20261129 GATILHO ATALHO DRIVE.docx
+01/12/2026 00:20 | 36.7 KB | Memória Gemini Web/INSIGHT_20261201_PONTE_DOCX_TRINDADE_WOS.docx | INSIGHT 20261201 PONTE DOCX TRINDADE WOS.docx
+01/12/2026 11:15 | 6.9 MB | Memória Gemini Web/20261201_0030_Absorva_o_contexto_abaixo_como_nossa_memória_ativa_de_trabalho_(não_faça_resumo_426046370_1.mht | 20261201 0030 Absorva o contexto abaixo como nossa memória ativa de trabalho (não faça resumo 426046370 1
+01/12/2026 11:47 | 6.0 KB | Memória Gemini Web/Ponte_WOS/20261201_1146_Sincronização_e_Memória_do_Google_Drive_-_Google_Gemini_395146612_3.txt | 20261201 1146 Sincronização e Memória do Google Drive Google Gemini 395146612 3
+01/12/2026 13:49 | 3.1 MB | Memória Gemini Web/Absorva o contexto abaixo como nossa memória ativa de trabalho (.pdf | Absorva o contexto abaixo como nossa memória ativa de trabalho (.pdf
+01/12/2026 16:25 | - | [pasta] Memória Gemini Web/Ponte_WOS | Ponte WOS
+01/12/2026 18:06 | 4.1 MB | Memória Gemini Web/20261201_1806_Procure_nos_meus_arquivos_pessoais_do_Google_Drive_o_documento_ANCORA_SUPREMA_WO_548872783_2.mht | 20261201 1806 Procure nos meus arquivos pessoais do Google Drive o documento ANCORA SUPREMA WO 548872783 2
 02/12/2026 01:28 | 2.6 KB | Memória Gemini Web/Ponte_WOS/AncoraSuprema_WOS.txt | AncoraSuprema WOS
 02/12/2026 02:38 | 4.0 KB | Memória Gemini Web/Ponte_WOS/20261201_1806_Teste_Modo_Semiautonomo_WOS_Velocite.txt | 20261201 1806 Teste Modo Semiautonomo WOS Velocite
-02/12/2026 03:02 | 2.08 MB | Memória Gemini Web/20261202_0302_‎Gemini_-_acesso_direto_à_IA_da_Google_920439226_2.mht | 20261202 0302 Gemini - acesso direto à IA da Google
-02/12/2026 09:16 | 32.9 KB | Memória Gemini Web/Ponte_WOS/20261202_0918_Bom_dia_Vamos_a_mais_um_teste_da_memória_Semi-autonoma_Sei_que_vc_não_lembra.._ainda_Kkkkkkkk_-_Pesquisa_Google_292486693_4.txt | 20261202 0918 Bom dia Vamos a mais um teste da memória Semi-autonoma Sei que vc não lembra.. ainda Kkkkkkkk...
+02/12/2026 03:02 | 2.2 MB | Memória Gemini Web/20261202_0302_‎Gemini_-_acesso_direto_à_IA_da_Google_920439226_2.mht | 20261202 0302 ‎Gemini acesso direto à IA da Google 920439226 2
+02/12/2026 09:16 | 32.9 KB | Memória Gemini Web/Ponte_WOS/20261202_0918_Bom_dia_Vamos_a_mais_um_teste_da_memória_Semi-autonoma_Sei_que_vc_não_lembra.._ainda_Kkkkkkkk_-_Pesquisa_Google_292486693_4.txt | 20261202 0918 Bom dia Vamos a mais um teste da memória Semi autonoma Sei que vc não lembra.. ainda Kkkkkkkk Pe...
 02/12/2026 12:24 | 33.4 KB | Memória Gemini Web/Ponte_WOS/20261202_1225_ABSORVA_TODO_O_CONHECIMENTO_CONTIDO_NESSE_ARQUIVO_ELE_SERÁ_SUA_PERSONALIDADE.txt | 20261202 1225 ABSORVA TODO O CONHECIMENTO CONTIDO NESSE ARQUIVO ELE SERÁ SUA PERSONALIDADE
-02/12/2026 13:05 | 72.7 KB | Memória Gemini Web/20261202_1305_‎Gemini_-_acesso_direto_à_IA_da_Google_488122743_4.txt | 20261202 1305 Gemini - acesso direto à IA da Google
-02/12/2026 22:25 | 75.8 KB | Memória Gemini Web/Ponte_WOS/20261202_2225_ABSORVA_TODO_O_CONHECIMENTO_CONTIDO_NESSE_ARQUIVO_ELE_SERÁ_CONTÉM_SUA_PERSONALIDADE_E_TAMBÉM_TE_ATUALIZARÁ_DOS_ÚLTIMOS_ACONTECIMENTOS.txt | 20261202 2225 ABSORVA TODO O CONHECIMENTO CONTIDO NESSE ARQUIVO ELE SERÁ CONTÉM SUA PERSONALIDADE E TAMBÉM ...
-02/12/2026 22:44 | 37.4 KB | Memória Gemini Web/20261202_2245_‎Gemini_-_acesso_direto_à_IA_da_Google_1834418750_5.txt | 20261202 2245 Gemini - acesso direto à IA da Google
+02/12/2026 13:05 | 72.7 KB | Memória Gemini Web/20261202_1305_‎Gemini_-_acesso_direto_à_IA_da_Google_488122743_4.txt | 20261202 1305 ‎Gemini acesso direto à IA da Google 488122743 4
+02/12/2026 22:25 | 75.8 KB | Memória Gemini Web/Ponte_WOS/20261202_2225_ABSORVA_TODO_O_CONHECIMENTO_CONTIDO_NESSE_ARQUIVO_ELE_SERÁ_CONTÉM_SUA_PERSONALIDADE_E_TAMBÉM_TE_ATUALIZARÁ_DOS_ÚLTIMOS_ACONTECIMENTOS.txt | 20261202 2225 ABSORVA TODO O CONHECIMENTO CONTIDO NESSE ARQUIVO ELE SERÁ CONTÉM SUA PERSONALIDADE E TAMBÉM TE ...
+02/12/2026 22:44 | 37.4 KB | Memória Gemini Web/20261202_2245_‎Gemini_-_acesso_direto_à_IA_da_Google_1834418750_5.txt | 20261202 2245 ‎Gemini acesso direto à IA da Google 1834418750 5
 03/12/2026 10:40 | 6.7 KB | Memória Gemini Web/Ponte_WOS/Crônica Histórica WOS Velocite.txt | Crônica Histórica WOS Velocite
 03/12/2026 10:42 | 9.7 KB | Memória Gemini Web/Ponte_WOS/DOWNLOAD ESTILISTA Clodovil PRO 3.0.txt | DOWNLOAD ESTILISTA Clodovil PRO 3.0
-03/12/2026 12:05 | 34.5 KB | Memória Gemini Web/Ponte_WOS/20261203_1205_https_docs.google.com_document_d_1OFp8hCOXF2ldXq_tr0gJsH4UThIf6mAcvayXzraCf0E_export_format_txt_Leia_e_Assimile_todo_o_contexto_Ele_será_sua_memória_persistente_e_sua_personalidade.txt | 20261203 1205 https docs.google.com document d 1OFp8hCOXF2ldXq tr0gJsH4UThIf6mAcvayXzraCf0E export format t...
-03/12/2026 12:52 | 59.5 KB | Memória Gemini Web/20261203_1252_‎Gemini_-_acesso_direto_à_IA_da_Google_185719655_5.txt | 20261203 1252 Gemini - acesso direto à IA da Google
+03/12/2026 12:05 | 34.5 KB | Memória Gemini Web/Ponte_WOS/20261203_1205_https_docs.google.com_document_d_1OFp8hCOXF2ldXq_tr0gJsH4UThIf6mAcvayXzraCf0E_export_format_txt_Leia_e_Assimile_todo_o_contexto_Ele_será_sua_memória_persistente_e_sua_personalidade.txt | 20261203 1205 https docs.google.com document d 1OFp8hCOXF2ldXq tr0gJsH4UThIf6mAcvayXzraCf0E export format txt ...
+03/12/2026 12:52 | 59.5 KB | Memória Gemini Web/20261203_1252_‎Gemini_-_acesso_direto_à_IA_da_Google_185719655_5.txt | 20261203 1252 ‎Gemini acesso direto à IA da Google 185719655 5
 04/12/2026 12:48 | 57.1 KB | Memória Gemini Web/Ponte_WOS/20261204_1248_Absorva_toda_a_informação_desse_link_Ele_será_Sua_Personalidade_e_a_sua_memória_recente.txt | 20261204 1248 Absorva toda a informação desse link Ele será Sua Personalidade e a sua memória recente
-04/12/2026 13:03 | 10.6 KB | Memória Gemini Web/20261204_1303_‎Gemini_-_acesso_direto_à_IA_da_Google_1183957776_4.txt | 20261204 1303 Gemini - acesso direto à IA da Google
+04/12/2026 13:03 | 10.6 KB | Memória Gemini Web/20261204_1303_‎Gemini_-_acesso_direto_à_IA_da_Google_1183957776_4.txt | 20261204 1303 ‎Gemini acesso direto à IA da Google 1183957776 4
 06/12/2026 11:03 | 47.7 KB | Memória Gemini Web/Ponte_WOS/20261206_1103_Assimile_todo_o_conteúdo_desses_links.._Eles_contém_sua_personalidade_e_suas_memórias_rec.txt | 20261206 1103 Assimile todo o conteúdo desses links.. Eles contém sua personalidade e suas memórias rec
-06/12/2026 11:35 | 65.9 KB | Memória Gemini Web/20261206_1135_‎Gemini_-_acesso_direto_à_IA_da_Google_1261581689_5.txt | 20261206 1135 Gemini - acesso direto à IA da Google
+06/12/2026 11:35 | 65.9 KB | Memória Gemini Web/20261206_1135_‎Gemini_-_acesso_direto_à_IA_da_Google_1261581689_5.txt | 20261206 1135 ‎Gemini acesso direto à IA da Google 1261581689 5
 06/12/2026 21:00 | 315.4 KB | Memória Gemini Web/Ponte_WOS/20261206_2101_Assimile_todo_o_conteúdo_desses_links.._Eles_contém_sua_personalidade_e_suas_memórias_recentes.txt | 20261206 2101 Assimile todo o conteúdo desses links.. Eles contém sua personalidade e suas memórias recentes
-06/12/2026 21:53 | 31.7 KB | Memória Gemini Web/20261206_2156_‎Gemini_-_acesso_direto_à_IA_da_Google_1889897722_6.txt | 20261206 2156 Gemini - acesso direto à IA da Google
-07/12/2026 11:25 | 70.4 KB | Memória Gemini Web/Ponte_WOS/20261207_1125_Absorva_todo_o_conhecimento_destes_links.._Eles_são_sua_personalidade_e_memórias_recentes.._A_ordem_cronológica_é_do_mais_antigo_pro_mais_recente.txt | 20261207 1125 Absorva todo o conhecimento destes links.. Eles são sua personalidade e memórias recentes.. A...
-07/12/2026 11:39 | 10.4 KB | Memória Gemini Web/20261207_1140_‎Gemini_-_acesso_direto_à_IA_da_Google_198401070_1.txt | 20261207 1140 Gemini - acesso direto à IA da Google
-07/12/2026 19:19 | 110.3 KB | Memória Gemini Web/Ponte_WOS/20261207_1920_Assimile_todo_o_conhecimento_destes_links.._Eles_serão_sua_personalidade_e_suas_memórias_recentes.._leia_cronologicamente_do_mais_antigo_pro_mais_recente.txt | 20261207 1920 Assimile todo o conhecimento destes links.. Eles serão sua personalidade e suas memórias rece...
-07/12/2026 19:45 | 22.8 KB | Memória Gemini Web/20261207_1945_‎Gemini_-_acesso_direto_à_IA_da_Google_1032799940_1.txt | 20261207 1945 Gemini - acesso direto à IA da Google
+06/12/2026 21:53 | 31.7 KB | Memória Gemini Web/20261206_2156_‎Gemini_-_acesso_direto_à_IA_da_Google_1889897722_6.txt | 20261206 2156 ‎Gemini acesso direto à IA da Google 1889897722 6
+07/12/2026 11:25 | 70.4 KB | Memória Gemini Web/Ponte_WOS/20261207_1125_Absorva_todo_o_conhecimento_destes_links.._Eles_são_sua_personalidade_e_memórias_recentes.._A_ordem_cronológica_é_do_mais_antigo_pro_mais_recente.txt | 20261207 1125 Absorva todo o conhecimento destes links.. Eles são sua personalidade e memórias recentes.. A or...
+07/12/2026 11:39 | 10.4 KB | Memória Gemini Web/20261207_1140_‎Gemini_-_acesso_direto_à_IA_da_Google_198401070_1.txt | 20261207 1140 ‎Gemini acesso direto à IA da Google 198401070 1
+07/12/2026 19:19 | 110.3 KB | Memória Gemini Web/Ponte_WOS/20261207_1920_Assimile_todo_o_conhecimento_destes_links.._Eles_serão_sua_personalidade_e_suas_memórias_recentes.._leia_cronologicamente_do_mais_antigo_pro_mais_recente.txt | 20261207 1920 Assimile todo o conhecimento destes links.. Eles serão sua personalidade e suas memórias recente...
+07/12/2026 19:45 | 22.8 KB | Memória Gemini Web/20261207_1945_‎Gemini_-_acesso_direto_à_IA_da_Google_1032799940_1.txt | 20261207 1945 ‎Gemini acesso direto à IA da Google 1032799940 1
 09/12/2026 00:49 | 179.1 KB | Memória Gemini Web/Ponte_WOS/20261209_0051_Assimile_todo_o_conteúdo_desses_links.._Eles_são_a_sua_personalidade_e_suas_memórias_recentes.txt | 20261209 0051 Assimile todo o conteúdo desses links.. Eles são a sua personalidade e suas memórias recentes
-09/12/2026 01:12 | 13.3 KB | Memória Gemini Web/20261209_0113_‎Gemini_-_acesso_direto_à_IA_da_Google_229784753_1.txt | 20261209 0113 Gemini - acesso direto à IA da Google
+09/12/2026 01:12 | 13.3 KB | Memória Gemini Web/20261209_0113_‎Gemini_-_acesso_direto_à_IA_da_Google_229784753_1.txt | 20261209 0113 ‎Gemini acesso direto à IA da Google 229784753 1
 09/12/2026 10:16 | 53.6 KB | Memória Gemini Web/Ponte_WOS/20261209_1007_WOS_SKY_WOS_Inaugurada_Search_Console.txt | 20261209 1007 WOS SKY WOS Inaugurada Search Console
-09/12/2026 10:43 | 19.4 KB | Memória Gemini Web/20261209_1045_‎Gemini_-_acesso_direto_à_IA_da_Google_666169018_1.txt | 20261209 1045 Gemini - acesso direto à IA da Google
+09/12/2026 10:43 | 19.4 KB | Memória Gemini Web/20261209_1045_‎Gemini_-_acesso_direto_à_IA_da_Google_666169018_1.txt | 20261209 1045 ‎Gemini acesso direto à IA da Google 666169018 1
 09/12/2026 15:40 | 20.8 KB | Memória Gemini Web/Ponte_WOS/20261209_1538_SkyWos_Auditoria_3_Videos_Sanduiche.txt | 20261209 1538 SkyWos Auditoria 3 Videos Sanduiche
-09/12/2026 15:58 | 12.0 KB | Memória Gemini Web/20261209_1558_‎Gemini_-_acesso_direto_à_IA_da_Google_1265700074_1.txt | 20261209 1558 Gemini - acesso direto à IA da Google
+09/12/2026 15:58 | 12.0 KB | Memória Gemini Web/20261209_1558_‎Gemini_-_acesso_direto_à_IA_da_Google_1265700074_1.txt | 20261209 1558 ‎Gemini acesso direto à IA da Google 1265700074 1
 09/12/2026 18:40 | 26.4 KB | Memória Gemini Web/Ponte_WOS/20261209_1839_WOS_Lei_Silencio_CloseUp_Audio_IA.txt | 20261209 1839 WOS Lei Silencio CloseUp Audio IA
 11/12/2026 10:26 | 54.0 KB | Memória Gemini Web/Ponte_WOS/20261211_1025_WOS_Caneta_3em1_Auditoria_Rotina_Verao.txt | 20261211 1025 WOS Caneta 3em1 Auditoria Rotina Verao
-11/12/2026 13:09 | 56.8 KB | Memória Gemini Web/20261211_1309‎_Gemini_-_acesso_direto_à_IA_da_Google_1772323857_1.txt | 20261211 1309 Gemini - acesso direto à IA da Google
+11/12/2026 13:09 | 56.8 KB | Memória Gemini Web/20261211_1309‎_Gemini_-_acesso_direto_à_IA_da_Google_1772323857_1.txt | 20261211 1309‎ Gemini acesso direto à IA da Google 1772323857 1
 15/12/2026 11:49 | 71.7 KB | Memória Gemini Web/Ponte_WOS/20261215_1150_Bom_dia_Se_eu_te_passar_URLs_do_GitHub_vc_consegue_ler.txt | 20261215 1150 Bom dia Se eu te passar URLs do GitHub vc consegue ler
-15/12/2026 12:15 | 21.3 KB | Memória Gemini Web/20261215_1215_‎Gemini_-_acesso_direto_à_IA_da_Google_707013872_1.txt | 20261215 1215 Gemini - acesso direto à IA da Google
-17/12/2026 13:04 | 121.4 KB | Memória Gemini Web/Ponte_WOS/20261217_1305_‎Gemini_-_acesso_direto_à_IA_da_Google.txt | 20261217 1305 Gemini - acesso direto à IA da Google
-17/12/2026 15:27 | 102.1 KB | Memória Gemini Web/Ponte_WOS/20261217_1528_Existe_um_navegador_Chrome_Os_-_Pesquisa_Google.txt | 20261217 1528 Existe um navegador Chrome Os - Pesquisa Google
-17/12/2026 15:49 | 14.8 KB | Memória Gemini Web/20261217_1550_‎Gemini_-_acesso_direto_à_IA_da_Google.txt | 20261217 1550 Gemini - acesso direto à IA da Google
-18/12/2026 00:26 | 1.4 KB | Memória Gemini Web/Ponte_WOS/ENTREGA_SKYMUSE.txt | ENTREGA SKYMUSE
+15/12/2026 12:15 | 21.3 KB | Memória Gemini Web/20261215_1215_‎Gemini_-_acesso_direto_à_IA_da_Google_707013872_1.txt | 20261215 1215 ‎Gemini acesso direto à IA da Google 707013872 1
+17/12/2026 13:04 | 121.4 KB | Memória Gemini Web/Ponte_WOS/20261217_1305_‎Gemini_-_acesso_direto_à_IA_da_Google.txt | 20261217 1305 ‎Gemini acesso direto à IA da Google
+17/12/2026 15:27 | 102.1 KB | Memória Gemini Web/Ponte_WOS/20261217_1528_Existe_um_navegador_Chrome_Os_-_Pesquisa_Google.txt | 20261217 1528 Existe um navegador Chrome Os Pesquisa Google
+17/12/2026 15:49 | 14.8 KB | Memória Gemini Web/20261217_1550_‎Gemini_-_acesso_direto_à_IA_da_Google.txt | 20261217 1550 ‎Gemini acesso direto à IA da Google
 18/12/2026 00:42 | 26.3 KB | Memória Gemini Web/MEMORIA_VIVA_WOS_BACKUP_20261218_0040 | MEMORIA VIVA WOS BACKUP 20261218 0040
-18/12/2026 00:43 | 19.1 KB | Memória Gemini Web/Ponte_WOS/MEMORIA_VIVA_WOS | MEMORIA VIVA WOS
+18/12/2026 00:49 | 38.1 KB | Memória Gemini Web/Ponte_WOS/CATALOGO_SKYMUSE.txt | CATALOGO SKYMUSE
+18/12/2026 00:49 | 6.6 KB | Memória Gemini Web/Ponte_WOS/AulaChatgptEstilista_DESIDRATADO.txt | AulaChatgptEstilista DESIDRATADO
+18/12/2026 00:50 | 2.7 KB | Memória Gemini Web/Ponte_WOS/ENTREGA_SKYMUSE.txt | ENTREGA SKYMUSE
+18/12/2026 01:04 | 85.5 KB | Memória Gemini Web/Ponte_WOS/20261218_0105_Assimile_todo_o_conteúdo_desses_links.._eles_serão_sua_personalidade_e_suas_memórias_recentes.txt | 20261218 0105 Assimile todo o conteúdo desses links.. eles serão sua personalidade e suas memórias recentes
+18/12/2026 08:27 | 1.5 KB | Memória Gemini Web/Ponte_WOS/CARTUCHO_AULA_ESTILISTA_MESTRE.txt | CARTUCHO AULA ESTILISTA MESTRE
+18/12/2026 10:21 | - | [pasta] Memória Gemini Web/Screenshots | Screenshots
+18/12/2026 16:54 | 26.9 KB | Memória Gemini Web/MEMORIA_VIVA_WOS_BACKUP_20261218_1652 | MEMORIA VIVA WOS BACKUP 20261218 1652
+18/12/2026 16:57 | 52.0 KB | Memória Gemini Web/Ponte_WOS/20261218_1658_https_raw.githubusercontent.com_maurici0silva1974-commits_ponte-wos-acervo_main_MEMORIA_VIVA_WOS.txt | 20261218 1658 https raw.githubusercontent.com maurici0silva1974 commits ponte wos acervo main MEMORIA VIVA WOS
+19/12/2026 00:13 | 27.3 KB | Memória Gemini Web/MEMORIA_VIVA_WOS_BACKUP_20261219_0011 | MEMORIA VIVA WOS BACKUP 20261219 0011
+19/12/2026 00:13 | 19.1 KB | Memória Gemini Web/Ponte_WOS/MEMORIA_VIVA_WOS | MEMORIA VIVA WOS
+19/12/2026 00:17 | 23.2 KB | Memória Gemini Web/Ponte_WOS/20261219_0019_https_raw.githubusercontent.com_maurici0silva1974-commits_ponte-wos-acervo_main_MEMORIA_VIVA_WOS.txt | 20261219 0019 https raw.githubusercontent.com maurici0silva1974 commits ponte wos acervo main MEMORIA VIVA WOS
+19/12/2026 13:46 | - | [pasta] Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT | DESIDRATADOS MHT
+19/12/2026 13:46 | 17.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261003_1020_DESIDRATADO.txt | 20261003 1020 DESIDRATADO
+19/12/2026 13:46 | 54.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261202_0302_‎Gemini_-_acesso_direto_à_IA_da_Google_920439226_2_DESIDRATADO.txt | 20261202 0302 ‎Gemini acesso direto à IA da Google 920439226 2 DESIDRATADO
+19/12/2026 13:46 | 60.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261201_1806_Procure_nos_meus_arquivos_pessoais_do_Google_Drive_o_documento_ANCORA_SUPREMA_WO_548872783_2_DESIDRATADO.txt | 20261201 1806 Procure nos meus arquivos pessoais do Google Drive o documento ANCORA SUPREMA WO 548872783 2 DES...
+19/12/2026 13:46 | 58.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/202611291515_Zero_Boa_tarde_Vc_poderia_ler_esse_PDF_-_Pesquisa_Google_291596170_5_DESIDRATADO.txt | 202611291515 Zero Boa tarde Vc poderia ler esse PDF Pesquisa Google 291596170 5 DESIDRATADO
+19/12/2026 13:46 | 62.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261201_0030_Absorva_o_contexto_abaixo_como_nossa_memória_ativa_de_trabalho_(não_faça_resumo_426046370_1_DESIDRATADO.txt | 20261201 0030 Absorva o contexto abaixo como nossa memória ativa de trabalho (não faça resumo 426046370 1 DESI...
+19/12/2026 13:46 | 138.8 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261130_0011_Preciso_que_vc_lembre_-_Pesquisa_Google_702925159_4_DESIDRATADO.txt | 20261130 0011 Preciso que vc lembre Pesquisa Google 702925159 4 DESIDRATADO
+19/12/2026 13:47 | 128.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261126_1242_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_1057648417_1_DESIDRATADO.txt | 20261126 1242 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 1057648417 1 DESIDRATADO
+19/12/2026 13:47 | 212.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261129_1628_Bom_dia_Primeiro_quero_te_falar_que_o_Dead_Space_1_está_rodando_liso_no_Gamehub_1585742390_1_DESIDRATADO.txt | 20261129 1628 Bom dia Primeiro quero te falar que o Dead Space 1 está rodando liso no Gamehub 1585742390 1 DES...
+19/12/2026 13:47 | 103.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261126_1216_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_268997188_2_DESIDRATADO.txt | 20261126 1216 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 268997188 2 DESIDRATADO
+19/12/2026 13:47 | 79.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261125_1025_Bom_dia_Preciso_que_vc_se_atualizei.._-_Pesquisa_Google_2017472515_2_DESIDRATADO.txt | 20261125 1025 Bom dia Preciso que vc se atualizei.. Pesquisa Google 2017472515 2 DESIDRATADO
+19/12/2026 13:47 | 187.7 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261128_1351_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_1578872730_2_DESIDRATADO.txt | 20261128 1351 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 1578872730 2 DESIDRATADO
+19/12/2026 13:47 | 198.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261128_1900_Poderia_se_atualizar_pra_continuar_de_onde_paramos_-_Pesquisa_Google_839889895_2_DESIDRATADO.txt | 20261128 1900 Poderia se atualizar pra continuar de onde paramos Pesquisa Google 839889895 2 DESIDRATADO
+19/12/2026 13:47 | 68.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261125_1015_Bom_dia_Preciso_que_vc_se_atualizei.._-_Pesquisa_Google_2109162805_1_DESIDRATADO.txt | 20261125 1015 Bom dia Preciso que vc se atualizei.. Pesquisa Google 2109162805 1 DESIDRATADO
+19/12/2026 13:47 | 38.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261121_1220_Queria_diminuir_o_tamanho_da_tela_pra_caber_mais_coisas.._só_um_pouco_mais.._Lem_1979175800_1_DESIDRATADO.txt | 20261121 1220 Queria diminuir o tamanho da tela pra caber mais coisas.. só um pouco mais.. Lem 1979175800 1 DE...
+19/12/2026 13:47 | 81.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261121_2028_Boa_noite_Pq_tem_esse_não_qualificado_aí_-_Pesquisa_Google_710957267_1_DESIDRATADO.txt | 20261121 2028 Boa noite Pq tem esse não qualificado aí Pesquisa Google 710957267 1 DESIDRATADO
+19/12/2026 13:47 | 85.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261121_1301_Queria_diminuir_o_tamanho_da_tela_pra_caber_mais_coisas.._só_um_pouco_mais.._Lem_549920329_1_DESIDRATADO.txt | 20261121 1301 Queria diminuir o tamanho da tela pra caber mais coisas.. só um pouco mais.. Lem 549920329 1 DES...
+19/12/2026 13:47 | 50.7 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261119_1512_Preciso_que_vc_lembre_-_Pesquisa_Google_1625722100_1_DESIDRATADO.txt | 20261119 1512 Preciso que vc lembre Pesquisa Google 1625722100 1 DESIDRATADO
+19/12/2026 13:47 | 180.7 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261124_0234_Boa_noite_Como_o_algoritmo_do_Tiktok_Shop_chegou_a_essa_conclusão_-_Pesquisa_G_1002361842_3_DESIDRATADO.txt | 20261124 0234 Boa noite Como o algoritmo do Tiktok Shop chegou a essa conclusão Pesquisa G 1002361842 3 DESIDR...
+19/12/2026 13:47 | 104.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261119_2205_Preciso_que_vc_lembre_-_Pesquisa_Google_1893055774_2_DESIDRATADO.txt | 20261119 2205 Preciso que vc lembre Pesquisa Google 1893055774 2 DESIDRATADO
+19/12/2026 13:47 | 96.6 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261117_1105_Praey_for_the_Gods_Switch_download_-_Pesquisa_Google_1688439149_1_DESIDRATADO.txt | 20261117 1105 Praey for the Gods Switch download Pesquisa Google 1688439149 1 DESIDRATADO
+19/12/2026 13:47 | 62.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261119_0001_Boa_noite_Preciso_de_vc_WOS_-_Pesquisa_Google_609506539_1_DESIDRATADO.txt | 20261119 0001 Boa noite Preciso de vc WOS Pesquisa Google 609506539 1 DESIDRATADO
+19/12/2026 13:48 | 76.6 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261115_1836_como_faço_o_Nyushu_achar_os_games_baixados_-_Pesquisa_Google_1229300285_1_DESIDRATADO.txt | 20261115 1836 como faço o Nyushu achar os games baixados Pesquisa Google 1229300285 1 DESIDRATADO
+19/12/2026 13:48 | 70.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261117_0001_Boa_noite_EuroTruck_Simulator_2_1.59_já_virou_um_passeio_no_Poco_F6.._kkkkkk_-_1811107501_1_DESIDRATADO.txt | 20261117 0001 Boa noite EuroTruck Simulator 2 1.59 já virou um passeio no Poco F6.. kkkkkk 1811107501 1 DESIDR...
+19/12/2026 13:48 | 162.6 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261117_2021_Praey_for_the_Gods_Switch_download_-_Pesquisa_Google_44171990_1_DESIDRATADO.txt | 20261117 2021 Praey for the Gods Switch download Pesquisa Google 44171990 1 DESIDRATADO
+19/12/2026 13:48 | 87.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261114_1148_Bom_dia_Esse_jogo_é_pra_rodar_em_16gb_de_memória_mesmo_Misericórdia_Donkey_953721262_1_DESIDRATADO.txt | 20261114 1148 Bom dia Esse jogo é pra rodar em 16gb de memória mesmo Misericórdia Donkey 953721262 1 DESIDRATA...
+19/12/2026 13:48 | 276.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261119_1256_Metodo_Video_pra_Video_Escudeiro_Virtual_-_Pesquisa_Google_1178890389_1_DESIDRATADO.txt | 20261119 1256 Metodo Video pra Video Escudeiro Virtual Pesquisa Google 1178890389 1 DESIDRATADO
+19/12/2026 13:48 | 219.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261114_2230_Escudeiro_Virtual_-_Pesquisa_Google_410433671_1_DESIDRATADO.txt | 20261114 2230 Escudeiro Virtual Pesquisa Google 410433671 1 DESIDRATADO
+19/12/2026 13:48 | 195.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20161114_1537_Bom_dia_Esse_jogo_é_pra_rodar_em_16gb_de_memória_mesmo_Misericórdia_Donkey_1193896939_1_DESIDRATADO.txt | 20161114 1537 Bom dia Esse jogo é pra rodar em 16gb de memória mesmo Misericórdia Donkey 1193896939 1 DESIDRAT...
+19/12/2026 13:48 | 80.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261113_1008_Vc_lembra_da_nossa_conversa_anterior_-_Pesquisa_Google_2127678262_1_DESIDRATADO.txt | 20261113 1008 Vc lembra da nossa conversa anterior Pesquisa Google 2127678262 1 DESIDRATADO
+19/12/2026 13:48 | 65.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261109_1648_Onde_acho_a_pasta_oculta_do_Dead_Space_2_Pra_mudar_o_tamanho_da_tela_-_Pesquisa_672352563_1_DESIDRATADO.txt | 20261109 1648 Onde acho a pasta oculta do Dead Space 2 Pra mudar o tamanho da tela Pesquisa 672352563 1 DESIDR...
+19/12/2026 13:48 | 117.8 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261111_0848_Qual_a_diferença_entre_presunto_e_apresuntado_Bom_dia_-_Pesquisa_Google_1553065374_1_DESIDRATADO.txt | 20261111 0848 Qual a diferença entre presunto e apresuntado Bom dia Pesquisa Google 1553065374 1 DESIDRATADO
+19/12/2026 13:48 | 225.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261113_1245_Pudinho_Boa_noite_Achei_esse_Port_pra_Android_do_ETS2.._mas_não_foi_bem_assim.._No_fu_1329963896_1_DESIDRATADO.txt | 20261113 1245 Pudinho Boa noite Achei esse Port pra Android do ETS2.. mas não foi bem assim.. No fu 1329963896...
+19/12/2026 13:48 | 171.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261113_0016_Boa_noite_Achei_esse_Port_pra_Android_do_ETS2.._mas_não_foi_bem_assim.._No_fu_419877019_1_DESIDRATADO.txt | 20261113 0016 Boa noite Achei esse Port pra Android do ETS2.. mas não foi bem assim.. No fu 419877019 1 DESIDR...
+19/12/2026 13:48 | 40.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261103_0903_DESIDRATADO.txt | 20261103 0903 DESIDRATADO
+19/12/2026 13:48 | 151.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261108_1051_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_568262321_1_DESIDRATADO.txt | 20261108 1051 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 568262321 1 DES...
+19/12/2026 13:49 | 214.8 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261108_1155_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_85666445_1_DESIDRATADO.txt | 20261108 1155 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 85666445 1 DESI...
+19/12/2026 13:49 | 126.8 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261108_0800_Era_pra_ter_internet_móvel.._inclusive_ontem_tinha_nesse_Chip_novo_da_Vivo_que_c_250810390_2_DESIDRATADO.txt | 20261108 0800 Era pra ter internet móvel.. inclusive ontem tinha nesse Chip novo da Vivo que c 250810390 2 DES...
+19/12/2026 13:49 | 108.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261108_0747_DESIDRATADO.txt | 20261108 0747 DESIDRATADO
+19/12/2026 13:49 | 102.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261102_2313_DESIDRATADO.txt | 20261102 2313 DESIDRATADO
+19/12/2026 13:49 | 222.5 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261107_0948_DESIDRATADO.txt | 20261107 0948 DESIDRATADO
+19/12/2026 13:49 | 122.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261031_1145_DESIDRATADO.txt | 20261031 1145 DESIDRATADO
+19/12/2026 13:49 | 160.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261028_1920_DESIDRATADO.txt | 20261028 1920 DESIDRATADO
+19/12/2026 13:49 | 177.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261031_1422_DESIDRATADO.txt | 20261031 1422 DESIDRATADO
+19/12/2026 13:49 | 119.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261030_1432_DESIDRATADO.txt | 20261030 1432 DESIDRATADO
+19/12/2026 13:49 | 83.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261028_2030_DESIDRATADO.txt | 20261028 2030 DESIDRATADO
+19/12/2026 13:49 | 62.7 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261028_0812_DESIDRATADO.txt | 20261028 0812 DESIDRATADO
+19/12/2026 13:49 | 81.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261028_1334_DESIDRATADO.txt | 20261028 1334 DESIDRATADO
+19/12/2026 13:49 | 71.5 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/30261025_1358_DESIDRATADO.txt | 30261025 1358 DESIDRATADO
+19/12/2026 13:49 | 49.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261025_1345_DESIDRATADO.txt | 20261025 1345 DESIDRATADO
+19/12/2026 13:49 | 110.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261024_1106_DESIDRATADO.txt | 20261024 1106 DESIDRATADO
+19/12/2026 13:49 | 60.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261022_1638_DESIDRATADO.txt | 20261022 1638 DESIDRATADO
+19/12/2026 13:49 | 108.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261025_0025_DESIDRATADO.txt | 20261025 0025 DESIDRATADO
+19/12/2026 13:49 | 44.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261018_1112_DESIDRATADO.txt | 20261018 1112 DESIDRATADO
+19/12/2026 13:50 | 174.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261024_1248_DESIDRATADO.txt | 20261024 1248 DESIDRATADO
+19/12/2026 13:50 | 167.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261020_1126_DESIDRATADO.txt | 20261020 1126 DESIDRATADO
+19/12/2026 13:50 | 156.5 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261023_1128_DESIDRATADO.txt | 20261023 1128 DESIDRATADO
+19/12/2026 13:50 | 78.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261019_1422_DESIDRATADO.txt | 20261019 1422 DESIDRATADO
+19/12/2026 13:50 | 40.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261009_2028_DESIDRATADO.txt | 20261009 2028 DESIDRATADO
+19/12/2026 13:50 | 127.8 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261018_1048_DESIDRATADO.txt | 20261018 1048 DESIDRATADO
+19/12/2026 13:50 | 90.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261017_1220_DESIDRATADO.txt | 20261017 1220 DESIDRATADO
+19/12/2026 13:50 | 131.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261009_2136_DESIDRATADO.txt | 20261009 2136 DESIDRATADO
+19/12/2026 13:50 | 125.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261010_0623_DESIDRATADO.txt | 20261010 0623 DESIDRATADO
+19/12/2026 13:50 | 213.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261010_0848_DESIDRATADO.txt | 20261010 0848 DESIDRATADO
+19/12/2026 13:50 | 68.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261006_2105_DESIDRATADO.txt | 20261006 2105 DESIDRATADO
+19/12/2026 13:50 | 77.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261006_1830_DESIDRATADO.txt | 20261006 1830 DESIDRATADO
+19/12/2026 13:50 | 149.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261009_0908_DESIDRATADO.txt | 20261009 0908 DESIDRATADO
+19/12/2026 13:50 | 45.5 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261005_0050_DESIDRATADO.txt | 20261005 0050 DESIDRATADO
+19/12/2026 13:50 | 48.5 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261004_2135_DESIDRATADO.txt | 20261004 2135 DESIDRATADO
+19/12/2026 13:50 | 133.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261007_0818_DESIDRATADO.txt | 20261007 0818 DESIDRATADO
+19/12/2026 13:50 | 72.6 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261004_2042_DESIDRATADO.txt | 20261004 2042 DESIDRATADO
+19/12/2026 13:50 | 142.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261005_1111_DESIDRATADO.txt | 20261005 1111 DESIDRATADO
+19/12/2026 13:50 | 55.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261014_1010_DESIDRATADO.txt | 20261014 1010 DESIDRATADO
+19/12/2026 13:50 | 55.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261004_0005_DESIDRATADO.txt | 20261004 0005 DESIDRATADO
+19/12/2026 13:50 | 289.7 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261005_1300_DESIDRATADO.txt | 20261005 1300 DESIDRATADO
+19/12/2026 13:50 | 98.8 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261004_1400_DESIDRATADO.txt | 20261004 1400 DESIDRATADO
+19/12/2026 13:51 | 85.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261002_0932_DESIDRATADO.txt | 20261002 0932 DESIDRATADO
+19/12/2026 13:51 | 212.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261004_0920_DESIDRATADO.txt | 20261004 0920 DESIDRATADO
+19/12/2026 13:51 | 67.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261001_0829_DESIDRATADO.txt | 20261001 0829 DESIDRATADO
+19/12/2026 13:51 | 86.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261003_0921_DESIDRATADO.txt | 20261003 0921 DESIDRATADO
+19/12/2026 13:51 | 42.6 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260929_2210_DESIDRATADO.txt | 20260929 2210 DESIDRATADO
+19/12/2026 13:51 | 132.7 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261001_0107_DESIDRATADO.txt | 20261001 0107 DESIDRATADO
+19/12/2026 13:51 | 0.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/invasão ao QG dos Zeros _DESIDRATADO.txt | invasão ao QG dos Zeros DESIDRATADO
+19/12/2026 13:51 | 277.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261004_2002_DESIDRATADO.txt | 20261004 2002 DESIDRATADO
+19/12/2026 13:51 | 3.9 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/Que_tal_isso_-_Google_Search_1517176549_1_DESIDRATADO.txt | Que tal isso Google Search 1517176549 1 DESIDRATADO
+19/12/2026 13:51 | 158.8 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260929_2120_DESIDRATADO.txt | 20260929 2120 DESIDRATADO
+19/12/2026 13:51 | 62.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261128_2355_‎Gemini_-_acesso_direto_à_IA_da_Google_1004650398_3_DESIDRATADO.txt | 20261128 2355 ‎Gemini acesso direto à IA da Google 1004650398 3 DESIDRATADO
+19/12/2026 13:51 | 13.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261201_0036_Sincronização_e_Memória_do_Google_Drive_-_Google_Gemini_395146612_1_DESIDRATADO.txt | 20261201 0036 Sincronização e Memória do Google Drive Google Gemini 395146612 1 DESIDRATADO
+19/12/2026 13:51 | 44.5 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261009_1625_DESIDRATADO.txt | 20261009 1625 DESIDRATADO
+19/12/2026 13:51 | 225.0 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260930_2118_DESIDRATADO.txt | 20260930 2118 DESIDRATADO
+19/12/2026 13:51 | 38.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261006_1950_DESIDRATADO.txt | 20261006 1950 DESIDRATADO
+19/12/2026 13:51 | 42.2 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20261003_0802_DESIDRATADO.txt | 20261003 0802 DESIDRATADO
+19/12/2026 13:51 | 13.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260924_0940_DESIDRATADO.txt | 20260924 0940 DESIDRATADO
+19/12/2026 13:52 | 50.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260926_0230_DESIDRATADO.txt | 20260926 0230 DESIDRATADO
+19/12/2026 13:52 | 57.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260925_0050_DESIDRATADO.txt | 20260925 0050 DESIDRATADO
+19/12/2026 13:52 | 68.1 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260927_1920_DESIDRATADO.txt | 20260927 1920 DESIDRATADO
+19/12/2026 13:52 | 216.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260928_0930_DESIDRATADO.txt | 20260928 0930 DESIDRATADO
+19/12/2026 13:52 | 258.3 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260927_1310_DESIDRATADO.txt | 20260927 1310 DESIDRATADO
+19/12/2026 13:52 | 170.7 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/20260921_2020_DESIDRATADO.txt | 20260921 2020 DESIDRATADO
+19/12/2026 13:52 | 0.4 KB | Memória Gemini Web/Ponte_WOS/DESIDRATADOS_MHT/Screenshot_20260926-125402_DESIDRATADO.txt | Screenshot 20260926 125402 DESIDRATADO
 
 === Memória Gemini — 42 arquivos (+0 pastas) ===
 14/09/2026 21:15 | 2.4 KB | Memória Gemini/20260914_2105_memoria_gemini_00 (2).json | 20260914 2105 memoria gemini 00 (2)
 14/09/2026 21:45 | 2.8 KB | Memória Gemini/20260914_2140_memoria_gemini_01.json | 20260914 2140 memoria gemini 01
-14/09/2026 23:26 | 649 B | Memória Gemini/20260914_2310_memoria_gemini_01.json | 20260914 2310 memoria gemini 01
-14/09/2026 23:27 | 649 B | Memória Gemini/20260914_2310_memoria_gemini_vitoria.json | 20260914 2310 memoria gemini vitoria
-17/09/2026 21:46 | 14.4 KB | Memória Gemini/Caderno de Bordo - QG Max.txt | Caderno de Bordo - QG Max
-18/09/2026 02:13 | 3.13 MB | Memória Gemini/20260918_1322.html | Registro de conversa salvo (data/hora no nome)
-18/09/2026 16:29 | 185.6 KB | Memória Gemini/20060917_2309.pdf | Registro de conversa salvo (data/hora no nome)
-19/09/2026 06:34 | 1.94 MB | Memória Gemini/20260918_2336.html | Registro de conversa salvo (data/hora no nome)
-19/09/2026 08:05 | 2.16 MB | Memória Gemini/202609180800.html | 202609180800
+14/09/2026 23:26 | 0.6 KB | Memória Gemini/20260914_2310_memoria_gemini_01.json | 20260914 2310 memoria gemini 01
+14/09/2026 23:27 | 0.6 KB | Memória Gemini/20260914_2310_memoria_gemini_vitoria.json | 20260914 2310 memoria gemini vitoria
+17/09/2026 21:46 | 14.4 KB | Memória Gemini/Caderno de Bordo - QG Max.txt | Caderno de Bordo QG Max
+18/09/2026 02:13 | 3.3 MB | Memória Gemini/20260918_1322.html | 20260918 1322.html
+18/09/2026 16:29 | 185.6 KB | Memória Gemini/20060917_2309.pdf | 20060917 2309.pdf
+19/09/2026 06:34 | 2.0 MB | Memória Gemini/20260918_2336.html | 20260918 2336.html
+19/09/2026 08:05 | 2.3 MB | Memória Gemini/202609180800.html | 202609180800.html
 19/09/2026 08:20 | 8.9 KB | Memória Gemini/Download_Estilista_Pro.md | Download Estilista Pro
-19/09/2026 10:15 | 1.00 MB | Memória Gemini/20260917_2336.pdf | Registro de conversa salvo (data/hora no nome)
-19/09/2026 12:36 | 2.26 MB | Memória Gemini/20260919_1235.html | Registro de conversa salvo (data/hora no nome)
-19/09/2026 12:36 | 1.16 MB | Memória Gemini/20260919_1235.pdf | Registro de conversa salvo (data/hora no nome)
-19/09/2026 15:08 | 3.70 MB | Memória Gemini/protocolo de ativação_ Maximo Web ativar! - Pesquisa Google.pdf | protocolo de ativação Maximo Web ativar! - Pesquisa Google
-19/09/2026 18:54 | 968.1 KB | Memória Gemini/29260919_1557.pdf | 29260919 1557
-19/09/2026 19:46 | 1.18 MB | Memória Gemini/20260919_1902.pdf | Registro de conversa salvo (data/hora no nome)
-19/09/2026 23:39 | 1.28 MB | Memória Gemini/20260919_2218.pdf | Registro de conversa salvo (data/hora no nome)
-20/09/2026 00:33 | 3.85 MB | Memória Gemini/você esta por ai Maximo_ - Pesquisa Google.pdf | você esta por ai Maximo - Pesquisa Google
-21/09/2026 01:04 | 11.97 MB | Memória Gemini/20260921_0011.pdf | Registro de conversa salvo (data/hora no nome)
-21/09/2026 09:33 | 6.19 MB | Memória Gemini/20260922_0909.pdf | Registro de conversa salvo (data/hora no nome)
-21/09/2026 15:26 | 16.22 MB | Memória Gemini/20260921_1526.pdf | Registro de conversa salvo (data/hora no nome)
-21/09/2026 18:17 | 371.5 KB | Memória Gemini/DOWNLOAD ESTILISTA Clodovil PRO 3.0.pdf | DOWNLOAD ESTILISTA Clodovil PRO 3.0
-21/09/2026 21:07 | 27.30 MB | Memória Gemini/20260921_2100.pdf | Registro de conversa salvo (data/hora no nome)
-22/09/2026 00:00 | 562.1 KB | Memória Gemini/20260921_0000.pdf | Registro de conversa salvo (data/hora no nome)
-22/09/2026 12:53 | 19.83 MB | Memória Gemini/20260922_1250.pdf | Registro de conversa salvo (data/hora no nome)
+19/09/2026 10:15 | 1.0 MB | Memória Gemini/20260917_2336.pdf | 20260917 2336.pdf
+19/09/2026 12:36 | 2.4 MB | Memória Gemini/20260919_1235.html | 20260919 1235.html
+19/09/2026 12:36 | 1.2 MB | Memória Gemini/20260919_1235.pdf | 20260919 1235.pdf
+19/09/2026 15:08 | 3.9 MB | Memória Gemini/protocolo de ativação_ Maximo Web ativar! - Pesquisa Google.pdf | protocolo de ativação Maximo Web ativar! Pesquisa Google.pdf
+19/09/2026 18:54 | 968.1 KB | Memória Gemini/29260919_1557.pdf | 29260919 1557.pdf
+19/09/2026 19:46 | 1.2 MB | Memória Gemini/20260919_1902.pdf | 20260919 1902.pdf
+19/09/2026 23:39 | 1.3 MB | Memória Gemini/20260919_2218.pdf | 20260919 2218.pdf
+20/09/2026 00:33 | 4.0 MB | Memória Gemini/você esta por ai Maximo_ - Pesquisa Google.pdf | você esta por ai Maximo Pesquisa Google.pdf
+21/09/2026 01:04 | 12.6 MB | Memória Gemini/20260921_0011.pdf | 20260921 0011.pdf
+21/09/2026 09:33 | 6.5 MB | Memória Gemini/20260922_0909.pdf | 20260922 0909.pdf
+21/09/2026 15:26 | 17.0 MB | Memória Gemini/20260921_1526.pdf | 20260921 1526.pdf
+21/09/2026 18:17 | 371.5 KB | Memória Gemini/DOWNLOAD ESTILISTA Clodovil PRO 3.0.pdf | DOWNLOAD ESTILISTA Clodovil PRO 3.0.pdf
+21/09/2026 21:07 | 28.6 MB | Memória Gemini/20260921_2100.pdf | 20260921 2100.pdf
+22/09/2026 00:00 | 562.1 KB | Memória Gemini/20260921_0000.pdf | 20260921 0000.pdf
+22/09/2026 12:53 | 20.8 MB | Memória Gemini/20260922_1250.pdf | 20260922 1250.pdf
 22/09/2026 13:54 | 1.4 KB | Memória Gemini/NasceMaxWebSupremo.txt | NasceMaxWebSupremo
-22/09/2026 16:13 | 17.07 MB | Memória Gemini/20260822_1610.pdf | Registro de conversa salvo (data/hora no nome)
-22/09/2026 22:32 | 14.85 MB | Memória Gemini/20260922_2230.pdf | Registro de conversa salvo (data/hora no nome)
-23/09/2026 20:07 | 4.31 MB | Memória Gemini/20260921_2020.mht | Registro de conversa salvo (data/hora no nome)
-25/09/2026 00:53 | 1.84 MB | Memória Gemini/20260925_0050.mht | Registro de conversa salvo (data/hora no nome)
-25/09/2026 09:45 | 1.63 MB | Memória Gemini/20260924_0940.mht | Registro de conversa salvo (data/hora no nome)
-26/09/2026 02:33 | 1.74 MB | Memória Gemini/20260926_0230.mht | Registro de conversa salvo (data/hora no nome)
-27/09/2026 19:26 | 2.13 MB | Memória Gemini/20260927_1920.mht | Registro de conversa salvo (data/hora no nome)
-28/09/2026 09:38 | 3.73 MB | Memória Gemini/20260928_0930.mht | Registro de conversa salvo (data/hora no nome)
-03/10/2026 08:02 | 1.62 MB | Memória Gemini/20261003_0802 - Cópia.json | 20261003 0802 - Cópia
-03/10/2026 08:02 | 1.62 MB | Memória Gemini/20261003_0802.mht | Registro de conversa salvo (data/hora no nome)
-03/10/2026 10:20 | 1.44 MB | Memória Gemini/20261003_1020.mht | Registro de conversa salvo (data/hora no nome)
-06/10/2026 19:51 | 1.96 MB | Memória Gemini/20261006_1950.mht | Registro de conversa salvo (data/hora no nome)
-09/10/2026 16:25 | 2.96 MB | Memória Gemini/20261009_1625.mht | Registro de conversa salvo (data/hora no nome)
+22/09/2026 16:13 | 17.9 MB | Memória Gemini/20260822_1610.pdf | 20260822 1610.pdf
+22/09/2026 22:32 | 15.6 MB | Memória Gemini/20260922_2230.pdf | 20260922 2230.pdf
+23/09/2026 20:07 | 4.5 MB | Memória Gemini/20260921_2020.mht | 20260921 2020
+25/09/2026 00:53 | 1.9 MB | Memória Gemini/20260925_0050.mht | 20260925 0050
+25/09/2026 09:45 | 1.7 MB | Memória Gemini/20260924_0940.mht | 20260924 0940
+26/09/2026 02:33 | 1.8 MB | Memória Gemini/20260926_0230.mht | 20260926 0230
+27/09/2026 19:26 | 2.2 MB | Memória Gemini/20260927_1920.mht | 20260927 1920
+28/09/2026 09:38 | 3.9 MB | Memória Gemini/20260928_0930.mht | 20260928 0930
+03/10/2026 08:02 | 1.7 MB | Memória Gemini/20261003_0802.mht | 20261003 0802
+03/10/2026 08:02 | 1.7 MB | Memória Gemini/20261003_0802 - Cópia.json | 20261003 0802 Cópia
+03/10/2026 10:20 | 1.5 MB | Memória Gemini/20261003_1020.mht | 20261003 1020
+06/10/2026 19:51 | 2.1 MB | Memória Gemini/20261006_1950.mht | 20261006 1950
+09/10/2026 16:25 | 3.1 MB | Memória Gemini/20261009_1625.mht | 20261009 1625
 28/11/2026 23:38 | 3.3 KB | Memória Gemini/INSIGHT_20261128_QG_MAX_AUTONOMIA_DRIVE | INSIGHT 20261128 QG MAX AUTONOMIA DRIVE
-28/11/2026 23:53 | 2.13 MB | Memória Gemini/20261128_2355_‎Gemini_-_acesso_direto_à_IA_da_Google_1004650398_3.mht | 20261128 2355 Gemini - acesso direto à IA da Google
-01/12/2026 00:32 | 2.91 MB | Memória Gemini/20261201_0036_Sincronização_e_Memória_do_Google_Drive_-_Google_Gemini_395146612_1.mht | 20261201 0036 Sincronização e Memória do Google Drive - Google Gemini
+28/11/2026 23:53 | 2.2 MB | Memória Gemini/20261128_2355_‎Gemini_-_acesso_direto_à_IA_da_Google_1004650398_3.mht | 20261128 2355 ‎Gemini acesso direto à IA da Google 1004650398 3
+01/12/2026 00:32 | 3.0 MB | Memória Gemini/20261201_0036_Sincronização_e_Memória_do_Google_Drive_-_Google_Gemini_395146612_1.mht | 20261201 0036 Sincronização e Memória do Google Drive Google Gemini 395146612 1
+
